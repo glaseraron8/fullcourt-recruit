@@ -1,0 +1,120 @@
+Reid State Technical College|Evergreen|AL
+North Arkansas College|Harrison|AR
+Arkansas State University–Newport|Newport|AR
+East Arkansas Community College|Forrest City|AR
+Arkansas State University Three Rivers|Malvern|AR
+Phillips Community College of the University of Arkansas|Helena-West Helena|AR
+Southeast Arkansas College|Pine Bluff|AR
+Chandler-Gilbert Community College|Chandler|AZ
+Glendale Community College (AZ)|Glendale|AZ
+Phoenix College|Phoenix|AZ
+Scottsdale Community College|Scottsdale|AZ
+South Mountain Community College|Phoenix|AZ
+Florida Gateway College|Lake City|FL
+Pasco–Hernando State College|New Port Richey|FL
+Black Hawk College|Moline|IL
+Carl Sandburg College|Galesburg|IL
+College of Lake County|Grayslake|IL
+Danville Area Community College|Danville|IL
+Elgin Community College|Elgin|IL
+Heartland Community College|Normal|IL
+Illinois Central College|East Peoria|IL
+Illinois Valley Community College|Oglesby|IL
+John Wood Community College|Quincy|IL
+Lewis and Clark Community College|Godfrey|IL
+Lincoln Land Community College|Springfield|IL
+McHenry County College|Crystal Lake|IL
+Moraine Valley Community College|Palos Hills|IL
+Morton College|Cicero|IL
+Oakton College|Des Plaines|IL
+Olive-Harvey College|Chicago|IL
+Parkland College|Champaign|IL
+Prairie State College|Chicago Heights|IL
+Rend Lake College|Ina|IL
+Sauk Valley Community College|Dixon|IL
+Spoon River College|Canton|IL
+Waubonsee Community College|Sugar Grove|IL
+Wilbur Wright College|Chicago|IL
+Marian University (Ancilla)|Donaldson|IN
+Clinton Community College (IA)|Clinton|IA
+Des Moines Area Community College|Boone|IA
+Kirkwood Community College|Cedar Rapids|IA
+North Iowa Area Community College|Mason City|IA
+Northwest Iowa Community College|Sheldon|IA
+Southwestern Community College (IA)|Creston|IA
+Western Iowa Tech Community College|Sioux City|IA
+Highland Community College (KS)|Highland|KS
+Johnson County Community College|Overland Park|KS
+Fort Scott Community College|Fort Scott|KS
+Baltimore City Community College|Baltimore|MD
+CCBC Catonsville|Catonsville|MD
+CCBC Dundalk|Dundalk|MD
+CCBC Essex|Essex|MD
+Cecil College|North East|MD
+College of Southern Maryland|La Plata|MD
+Howard Community College|Columbia|MD
+Prince George's Community College|Largo|MD
+Massasoit Community College|Brockton|MA
+Alpena Community College|Alpena|MI
+Bay College|Escanaba|MI
+Delta College|University Center|MI
+Glen Oaks Community College|Centreville|MI
+Gogebic Community College|Ironwood|MI
+Grand Rapids Community College|Grand Rapids|MI
+Henry Ford College|Dearborn|MI
+Jackson College|Jackson|MI
+Kellogg Community College|Battle Creek|MI
+Kirtland Community College|Roscommon|MI
+Lake Michigan College|Benton Harbor|MI
+Lansing Community College|Lansing|MI
+Macomb Community College|Warren|MI
+Montcalm Community College|Sidney|MI
+Mott Community College|Flint|MI
+Muskegon Community College|Muskegon|MI
+North Central Michigan College|Petoskey|MI
+Oakland Community College|Bloomfield Hills|MI
+Schoolcraft College|Livonia|MI
+St. Clair County Community College|Port Huron|MI
+Wayne County Community College District|Detroit|MI
+Dakota County Technical College|Rosemount|MN
+Metropolitan Community College–Longview|Lee's Summit|MO
+Metropolitan Community College–Penn Valley|Kansas City|MO
+North Central Missouri College|Trenton|MO
+St. Louis Community College|Florissant|MO
+Central Community College|Columbus|NE
+Southeast Community College|Lincoln|NE
+Burlington County College|Pemberton|NJ
+County College of Morris|Randolph|NJ
+Essex County College|Newark|NJ
+Mercer County Community College|Trenton|NJ
+Salem Community College|Carneys Point|NJ
+Erie Community College|Buffalo|NY
+Hudson Valley Community College|Troy|NY
+Jamestown Community College|Jamestown|NY
+Monroe Community College|Rochester|NY
+SUNY Niagara|Sanborn|NY
+Orange County Community College|Middletown|NY
+Fayetteville Technical Community College|Fayetteville|NC
+Forsyth Technical Community College|Winston-Salem|NC
+Mayland Community College|Spruce Pine|NC
+Robeson Community College|Lumberton|NC
+Vance-Granville Community College|Henderson|NC
+Dakota College at Bottineau|Bottineau|ND
+United Tribes Technical College|Bismarck|ND
+Bryant & Stratton College (Solon)|Solon|OH
+Cincinnati State Technical and Community College|Cincinnati|OH
+Clark State College|Springfield|OH
+Columbus State Community College|Columbus|OH
+Cuyahoga Community College|Parma|OH
+Edison State Community College|Piqua|OH
+Lakeland Community College|Kirtland|OH
+Sinclair Community College|Dayton|OH
+Community College of Beaver County|Monaca|PA
+Harcum College|Bryn Mawr|PA
+Community College of Rhode Island|Warwick|RI
+Patrick & Henry Community College|Martinsville|VA
+Danville Community College|Danville|VA
+Northern Virginia Community College|Annandale|VA
+Bryant & Stratton College (Virginia Beach)|Virginia Beach|VA
+Blackhawk Technical College|Janesville|WI
+Bryant & Stratton College (Milwaukee)|Milwaukee|WI

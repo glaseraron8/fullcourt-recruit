@@ -1,0 +1,225 @@
+Abraham Baldwin Agricultural College|Tifton|GA|Southern States Athletic Conference
+Andrew College|Cuthbert|GA|Southern States Athletic Conference
+Aquinas College|Grand Rapids|MI|Wolverine–Hoosier Athletic Conference
+Arizona Christian University|Phoenix|AZ|Great Southwest Athletic Conference
+Arkansas Baptist College|Little Rock|AR|Continental Athletic Conference
+Ave Maria University|Ave Maria|FL|Sun Conference
+Avila University|Kansas City|MO|Kansas Collegiate Athletic Conference
+Baker University|Baldwin City|KS|Heart of America Athletic Conference
+Bellevue University|Bellevue|NE|Frontier Conference
+Benedictine College|Atchison|KS|Heart of America Athletic Conference
+Benedictine University at Mesa|Mesa|AZ|Great Southwest Athletic Conference
+Bethany College|Lindsborg|KS|Kansas Collegiate Athletic Conference
+Bethel College (KS)|North Newton|KS|Kansas Collegiate Athletic Conference
+Bethel University (IN)|Mishawaka|IN|Crossroads League
+Bethel University (TN)|McKenzie|TN|Mid-South Conference
+Bismarck State College|Bismarck|ND|Frontier Conference
+Blue Mountain Christian University|Blue Mountain|MS|Southern States Athletic Conference
+Bluefield University|Bluefield|VA|Appalachian Athletic Conference
+Brenau University|Gainesville|GA|Appalachian Athletic Conference
+Brescia University|Owensboro|KY|River States Conference
+Brewton–Parker Christian University|Mount Vernon|GA|Southern States Athletic Conference
+Briar Cliff University|Sioux City|IA|Great Plains Athletic Conference
+Bryan College|Dayton|TN|Appalachian Athletic Conference
+Bushnell University|Eugene|OR|Cascade Collegiate Conference
+Calumet College of St. Joseph|Whiting|IN|Chicagoland Collegiate Athletic Conference
+Campbellsville University|Campbellsville|KY|Mid-South Conference
+Carolina University|Winston-Salem|NC|Continental Athletic Conference
+Carroll College (MT)|Helena|MT|Frontier Conference
+Central Baptist College|Conway|AR|American Midwest Conference
+Central Christian College of Kansas|McPherson|KS|Sooner Athletic Conference
+Central Methodist University|Fayette|MO|Heart of America Athletic Conference
+Champion Christian College|Hot Springs|AR|Continental Athletic Conference
+Clarke University|Dubuque|IA|Heart of America Athletic Conference
+Cleary University|Howell|MI|Wolverine–Hoosier Athletic Conference
+College of Coastal Georgia|Brunswick|GA|Sun Conference
+Columbia College (MO)|Columbia|MO|American Midwest Conference
+Columbia College (SC)|Columbia|SC|Appalachian Athletic Conference
+Columbia International University|Columbia|SC|Appalachian Athletic Conference
+Concordia University (NE)|Seward|NE|Great Plains Athletic Conference
+Corban University|Salem|OR|Cascade Collegiate Conference
+Cornerstone University|Grand Rapids|MI|Wolverine–Hoosier Athletic Conference
+Cottey College|Nevada|MO|American Midwest Conference
+Crowley's Ridge College|Paragould|AR|American Midwest Conference
+Culver–Stockton College|Canton|MO|Heart of America Athletic Conference
+Cumberland University|Lebanon|TN|Mid-South Conference
+University of the Cumberlands|Williamsburg|KY|Mid-South Conference
+Dakota State University|Madison|SD|Frontier Conference
+Dakota Wesleyan University|Mitchell|SD|Great Plains Athletic Conference
+Dalton State College|Dalton|GA|Southern States Athletic Conference
+Defiance College|Defiance|OH|Wolverine–Hoosier Athletic Conference
+Dickinson State University|Dickinson|ND|Frontier Conference
+Dillard University|New Orleans|LA|HBCU Athletic Conference
+Doane University|Crete|NE|Great Plains Athletic Conference
+Dordt University|Sioux Center|IA|Great Plains Athletic Conference
+Eastern Oregon University|La Grande|OR|Cascade Collegiate Conference
+Embry–Riddle Aeronautical University (Prescott)|Prescott|AZ|Great Southwest Athletic Conference
+Evangel University|Springfield|MO|Kansas Collegiate Athletic Conference
+The Evergreen State College|Olympia|WA|Cascade Collegiate Conference
+Faulkner University|Montgomery|AL|Southern States Athletic Conference
+Fisher College|Boston|MA|Continental Athletic Conference
+Fisk University|Nashville|TN|HBCU Athletic Conference
+Florida College|Temple Terrace|FL|Continental Athletic Conference
+Florida Memorial University|Miami Gardens|FL|Sun Conference
+Florida National University|Miami|FL|Continental Athletic Conference
+Freed–Hardeman University|Henderson|TN|Mid-South Conference
+Friends University|Wichita|KS|Kansas Collegiate Athletic Conference
+Georgetown College|Georgetown|KY|Mid-South Conference
+Georgia Gwinnett College|Lawrenceville|GA|Continental Athletic Conference
+Georgia Southern University–East Georgia Campus|Swainsboro|GA|Continental Athletic Conference
+Goshen College|Goshen|IN|Crossroads League
+Governors State University|University Park|IL|Chicagoland Collegiate Athletic Conference
+Grace College & Seminary|Winona Lake|IN|Crossroads League
+Graceland University|Lamoni|IA|Heart of America Athletic Conference
+Grand View University|Des Moines|IA|Heart of America Athletic Conference
+Hannibal–LaGrange University|Hannibal|MO|American Midwest Conference
+Harris–Stowe State University|St. Louis|MO|American Midwest Conference
+Haskell Indian Nations University|Lawrence|KS|Continental Athletic Conference
+Hastings College|Hastings|NE|Great Plains Athletic Conference
+University of Health Sciences and Pharmacy in St. Louis|St. Louis|MO|American Midwest Conference
+Hesston College|Hesston|KS|Continental Athletic Conference
+Holy Cross College (IN)|Notre Dame|IN|Chicagoland Collegiate Athletic Conference
+Hope International University|Fullerton|CA|Great Southwest Athletic Conference
+Huntington University|Huntington|IN|Crossroads League
+Huston–Tillotson University|Austin|TX|HBCU Athletic Conference
+College of Idaho|Caldwell|ID|Cascade Collegiate Conference
+Indiana Tech|Fort Wayne|IN|Wolverine–Hoosier Athletic Conference
+Indiana University Columbus|Columbus|IN|River States Conference
+Indiana University East|Richmond|IN|River States Conference
+Indiana University Kokomo|Kokomo|IN|River States Conference
+Indiana University Northwest|Gary|IN|Chicagoland Collegiate Athletic Conference
+Indiana University South Bend|South Bend|IN|Chicagoland Collegiate Athletic Conference
+Indiana University Southeast|New Albany|IN|River States Conference
+Indiana Wesleyan University|Marion|IN|Crossroads League
+Jarvis Christian University|Hawkins|TX|HBCU Athletic Conference
+John Brown University|Siloam Springs|AR|Sooner Athletic Conference
+Johnson University|Kimberlin Heights|TN|Appalachian Athletic Conference
+Judson University|Elgin|IL|Chicagoland Collegiate Athletic Conference
+Kansas Wesleyan University|Salina|KS|Kansas Collegiate Athletic Conference
+Keiser University|West Palm Beach|FL|Sun Conference
+Kentucky Christian University|Grayson|KY|River States Conference
+La Sierra University|Riverside|CA|Great Southwest Athletic Conference
+Langston University|Langston|OK|Sooner Athletic Conference
+Lawrence Technological University|Southfield|MI|Wolverine–Hoosier Athletic Conference
+Lewis–Clark State College|Lewiston|ID|Cascade Collegiate Conference
+Life University|Marietta|GA|Southern States Athletic Conference
+Life Pacific University|San Dimas|CA|Great Southwest Athletic Conference
+Lindsey Wilson University|Columbia|KY|Mid-South Conference
+Louisiana Christian University|Pineville|LA|Red River Athletic Conference
+LSU Alexandria|Alexandria|LA|Red River Athletic Conference
+LSU Shreveport|Shreveport|LA|Red River Athletic Conference
+Loyola University New Orleans|New Orleans|LA|Southern States Athletic Conference
+Madonna University|Livonia|MI|Wolverine–Hoosier Athletic Conference
+Marian University (IN)|Indianapolis|IN|Crossroads League
+The Master's University|Santa Clarita|CA|Great Southwest Athletic Conference
+Mayville State University|Mayville|ND|Frontier Conference
+McPherson College|McPherson|KS|Kansas Collegiate Athletic Conference
+University of Michigan–Dearborn|Dearborn|MI|Wolverine–Hoosier Athletic Conference
+Mid-America Christian University|Oklahoma City|OK|Sooner Athletic Conference
+MidAmerica Nazarene University|Olathe|KS|Heart of America Athletic Conference
+Midland University|Fremont|NE|Great Plains Athletic Conference
+Midway University|Midway|KY|River States Conference
+Milligan University|Elizabethton|TN|Appalachian Athletic Conference
+Mission University|Springfield|MO|American Midwest Conference
+Missouri Baptist University|St. Louis|MO|Heart of America Athletic Conference
+Missouri Valley College|Marshall|MO|Heart of America Athletic Conference
+University of Mobile|Prichard|AL|Southern States Athletic Conference
+Montana State University–Northern|Havre|MT|Frontier Conference
+Montana Tech|Butte|MT|Frontier Conference
+University of Montana Western|Dillon|MT|Frontier Conference
+Montreat College|Montreat|NC|Appalachian Athletic Conference
+Morningside University|Sioux City|IA|Great Plains Athletic Conference
+Morris College|Sumter|SC|Continental Athletic Conference
+Mount Marty University|Yankton|SD|Great Plains Athletic Conference
+Mount Mary University|Milwaukee|WI|Chicagoland Collegiate Athletic Conference
+Mount Mercy University|Cedar Rapids|IA|Heart of America Athletic Conference
+Mount Vernon Nazarene University|Mount Vernon|OH|Crossroads League
+Nelson University|Waxahachie|TX|Sooner Athletic Conference
+New College of Florida|Sarasota|FL|Sun Conference
+North American University|Stafford|TX|Red River Athletic Conference
+University of North Texas at Dallas|Dallas|TX|Red River Athletic Conference
+Northern New Mexico College|Española|NM|California Pacific Conference
+Northwest University|Kirkland|WA|Cascade Collegiate Conference
+Northwestern College (IA)|Orange City|IA|Great Plains Athletic Conference
+University of Northwestern Ohio|Lima|OH|Wolverine–Hoosier Athletic Conference
+Oakwood University|Huntsville|AL|HBCU Athletic Conference
+Oklahoma City University|Oklahoma City|OK|Sooner Athletic Conference
+Oklahoma Panhandle State University|Goodwell|OK|Sooner Athletic Conference
+Oklahoma Wesleyan University|Bartlesville|OK|Kansas Collegiate Athletic Conference
+Olivet Nazarene University|Bourbonnais|IL|Chicagoland Collegiate Athletic Conference
+Oregon Tech|Klamath Falls|OR|Cascade Collegiate Conference
+Ottawa University|Ottawa|KS|Kansas Collegiate Athletic Conference
+Ottawa University Arizona|Surprise|AZ|Great Southwest Athletic Conference
+Our Lady of the Lake University|San Antonio|TX|Red River Athletic Conference
+College of the Ozarks|Point Lookout|MO|Sooner Athletic Conference
+Pacific Union College|Angwin|CA|California Pacific Conference
+Park University|Parkville|MO|Heart of America Athletic Conference
+Park University Gilbert|Gilbert|AZ|Great Southwest Athletic Conference
+Paul Quinn College|Dallas|TX|HBCU Athletic Conference
+Peru State College|Peru|NE|Heart of America Athletic Conference
+Philander Smith University|Little Rock|AR|HBCU Athletic Conference
+University of Pikeville|Pikeville|KY|Appalachian Athletic Conference
+Point University|West Point|GA|Southern States Athletic Conference
+University of Providence|Great Falls|MT|Frontier Conference
+Reinhardt University|Waleska|GA|Appalachian Athletic Conference
+University of Rio Grande|Rio Grande|OH|River States Conference
+Rochester Christian University|Rochester Hills|MI|Wolverine–Hoosier Athletic Conference
+Rocky Mountain College|Billings|MT|Frontier Conference
+Rust College|Holly Springs|MS|HBCU Athletic Conference
+St. Ambrose University|Davenport|IA|Heart of America Athletic Conference
+University of St. Francis (IL)|Joliet|IL|Chicagoland Collegiate Athletic Conference
+University of Saint Francis (IN)|Fort Wayne|IN|Crossroads League
+University of Saint Mary|Leavenworth|KS|Kansas Collegiate Athletic Conference
+College of Saint Mary|Omaha|NE|Great Plains Athletic Conference
+Saint Mary-of-the-Woods College|Saint Mary of the Woods|IN|River States Conference
+St. Thomas University (FL)|Miami Gardens|FL|Sun Conference
+Saint Xavier University|Chicago|IL|Chicagoland Collegiate Athletic Conference
+University of Science and Arts of Oklahoma|Chickasha|OK|Sooner Athletic Conference
+Simpson University|Redding|CA|California Pacific Conference
+Southeastern University|Lakeland|FL|Sun Conference
+Southern University at New Orleans|New Orleans|LA|HBCU Athletic Conference
+Southern Oregon University|Ashland|OR|Cascade Collegiate Conference
+University of the Southwest|Hobbs|NM|Red River Athletic Conference
+Southwestern College (KS)|Winfield|KS|Kansas Collegiate Athletic Conference
+Southwestern Christian University|Bethany|OK|Sooner Athletic Conference
+Spartanburg Methodist College|Spartanburg|SC|Appalachian Athletic Conference
+Spring Arbor University|Spring Arbor|MI|Crossroads League
+Stanton University|Anaheim|CA|California Pacific Conference
+Stephens College|Columbia|MO|American Midwest Conference
+Sterling College|Sterling|KS|Kansas Collegiate Athletic Conference
+Stillman College|Tuscaloosa|AL|HBCU Athletic Conference
+Tabor College|Hillsboro|KS|Kansas Collegiate Athletic Conference
+Talladega College|Talladega|AL|HBCU Athletic Conference
+Taylor University|Upland|IN|Crossroads League
+University of Tennessee Southern|Pulaski|TN|Southern States Athletic Conference
+Tennessee Wesleyan University|Athens|TN|Appalachian Athletic Conference
+Texas A&M University–San Antonio|San Antonio|TX|Red River Athletic Conference
+Texas A&M University–Texarkana|Texarkana|TX|Red River Athletic Conference
+Texas College|Tyler|TX|Red River Athletic Conference
+Texas Wesleyan University|Fort Worth|TX|Sooner Athletic Conference
+Thomas University|Thomasville|GA|Southern States Athletic Conference
+Tougaloo College|Tougaloo|MS|HBCU Athletic Conference
+Truett McConnell University|Cleveland|GA|Appalachian Athletic Conference
+Union Commonwealth University|Barbourville|KY|Appalachian Athletic Conference
+Valley City State University|Valley City|ND|Frontier Conference
+University of the Virgin Islands|Saint Thomas|VI|HBCU Athletic Conference
+Viterbo University|La Crosse|WI|Chicagoland Collegiate Athletic Conference
+Voorhees University|Denmark|SC|HBCU Athletic Conference
+Waldorf University|Forest City|IA|Great Plains Athletic Conference
+Walla Walla University|College Place|WA|Cascade Collegiate Conference
+Warner University|Lake Wales|FL|Sun Conference
+Warner Pacific University|Portland|OR|Cascade Collegiate Conference
+Washington Adventist University|Takoma Park|MD|Continental Athletic Conference
+Wayland Baptist University|Plainview|TX|Sooner Athletic Conference
+Webber International University|Babson Park|FL|Sun Conference
+Wesleyan College (GA)|Macon|GA|Southern States Athletic Conference
+WVU Institute of Technology|Beckley|WV|River States Conference
+Westcliff University|Irvine|CA|California Pacific Conference
+Wilberforce University|Wilberforce|OH|HBCU Athletic Conference
+Wiley University|Marshall|TX|HBCU Athletic Conference
+William Carey University|Hattiesburg|MS|Southern States Athletic Conference
+William Penn University|Oskaloosa|IA|Heart of America Athletic Conference
+William Woods University|Fulton|MO|Heart of America Athletic Conference
+Williams Baptist University|Walnut Ridge|AR|American Midwest Conference
+Xavier University of Louisiana|New Orleans|LA|Southern States Athletic Conference
+York University (NE)|York|NE|Kansas Collegiate Athletic Conference

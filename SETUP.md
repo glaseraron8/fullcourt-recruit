@@ -17,3 +17,9 @@ The page can't browse the web itself, so this runs as a Supabase Edge Function:
 3. `supabase functions deploy coach-lookup` (code is in supabase/functions/coach-lookup/index.ts).
 4. In the app, choosing a school now checks its official coaching staff. A name only appears in the coach dropdown if the cited official page was fetched and really contains that name. Anything unverifiable is left out, and the app tells you it couldn't verify. Results are cached for 14 days; use Re-check coaches to refresh.
 This costs a small amount of Anthropic API usage per school looked up. I could not test this function against live services, so run one school (try a Division I and a Division III school) and check the names against the staff page.
+
+## College Scorecard key (school academic data)
+School pages load SAT, acceptance rate, graduation rate and cost live from the U.S. Dept. of Education College Scorecard API.
+1. Get a free key at https://api.data.gov/signup (email only).
+2. In Vercel, add an environment variable `SCORECARD_API_KEY` with that key (Production), then redeploy.
+Without a key the site uses the shared `DEMO_KEY`, which is rate limited (about 30 requests per hour per visitor).

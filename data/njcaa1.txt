@@ -1,0 +1,242 @@
+Bevill State Community College|Sumiton|AL
+Bishop State Community College|Mobile|AL
+Calhoun Community College|Tanner|AL
+Chattahoochee Valley Community College|Phenix City|AL
+Central Alabama Community College|Alexander City|AL
+Coastal Alabama Community College|Bay Minette|AL
+Coastal Alabama Community College Brewton|Brewton|AL
+Coastal Alabama Community College Monroeville|Monroeville|AL
+Enterprise-Ozark Community College|Enterprise|AL
+Gadsden State Community College|Gadsden|AL
+Lawson State Community College|Birmingham|AL
+Lurleen B. Wallace Community College|Andalusia|AL
+Marion Military Institute|Marion|AL
+Northeast Alabama Community College|Rainsville|AL
+Shelton State Community College|Tuscaloosa|AL
+Snead State Community College|Boaz|AL
+Southern Union State Community College|Wadley|AL
+Wallace Community College|Dothan|AL
+Wallace Community College Selma|Selma|AL
+Wallace State Community College|Hanceville|AL
+Arizona Western College|Yuma|AZ
+Central Arizona College|Coolidge|AZ
+Cochise College|Douglas|AZ
+Eastern Arizona College|Thatcher|AZ
+Mesa Community College|Mesa|AZ
+Mohave Community College|Bullhead City|AZ
+Pima Community College|Tucson|AZ
+Yavapai College|Prescott|AZ
+Community Christian College|Redlands|CA
+Colorado Northwestern Community College|Rangely|CO
+Lamar Community College|Lamar|CO
+Northeastern Junior College|Sterling|CO
+Otero College|La Junta|CO
+Trinidad State College|Trinidad|CO
+ASA College|Miami|FL
+Broward College|Fort Lauderdale|FL
+Chipola College|Marianna|FL
+College of Central Florida|Ocala|FL
+Daytona State College|Daytona Beach|FL
+Eastern Florida State College|Cocoa|FL
+Florida SouthWestern State College|Fort Myers|FL
+Florida State College at Jacksonville|Jacksonville|FL
+Gulf Coast State College|Panama City|FL
+Hillsborough Community College|Tampa|FL
+Indian River State College|Fort Pierce|FL
+Lake-Sumter State College|Leesburg|FL
+Miami Dade College|Miami|FL
+North Florida Community College|Madison|FL
+Northwest Florida State College|Niceville|FL
+Palm Beach State College|Lake Worth|FL
+Pensacola State College|Pensacola|FL
+Polk State College|Winter Haven|FL
+Santa Fe College|Gainesville|FL
+Seminole State College of Florida|Sanford|FL
+South Florida State College|Avon Park|FL
+State College of Florida, Manatee-Sarasota|Bradenton|FL
+St. Johns River State College|Palatka|FL
+St. Petersburg College|St. Petersburg|FL
+Tallahassee Community College|Tallahassee|FL
+Albany Technical College|Albany|GA
+Atlanta Metropolitan State College|Atlanta|GA
+Chattahoochee Technical College|Marietta|GA
+Georgia Highlands College|Rome|GA
+Georgia Military College|Milledgeville|GA
+Gordon State College|Barnesville|GA
+South Georgia Technical College|Americus|GA
+Waycross College|Waycross|GA
+North Idaho College|Coeur d'Alene|ID
+College of Southern Idaho|Twin Falls|ID
+Frontier Community College|Fairfield|IL
+John A. Logan College|Carterville|IL
+Kaskaskia College|Centralia|IL
+Kishwaukee College|Malta|IL
+Lake Land College|Mattoon|IL
+Lincoln Trail College|Robinson|IL
+Olney Central College|Olney|IL
+Shawnee Community College|Ullin|IL
+South Suburban College|South Holland|IL
+Southeastern Illinois College|Harrisburg|IL
+Southwestern Illinois College|Belleville|IL
+Triton College|River Grove|IL
+Wabash Valley College|Mount Carmel|IL
+Vincennes University|Vincennes|IN
+Ellsworth Community College|Iowa Falls|IA
+Hawkeye Community College|Waterloo|IA
+Indian Hills Community College|Ottumwa|IA
+Iowa Central Community College|Fort Dodge|IA
+Iowa Lakes Community College|Estherville|IA
+Iowa Western Community College|Council Bluffs|IA
+Marshalltown Community College|Marshalltown|IA
+Allen Community College|Iola|KS
+Barton Community College|Great Bend|KS
+Butler Community College|El Dorado|KS
+Cloud County Community College|Concordia|KS
+Coffeyville Community College|Coffeyville|KS
+Colby Community College|Colby|KS
+Cowley College|Arkansas City|KS
+Dodge City Community College|Dodge City|KS
+Garden City Community College|Garden City|KS
+Hutchinson Community College|Hutchinson|KS
+Independence Community College|Independence|KS
+Northwest Kansas Technical College|Goodland|KS
+Pratt Community College|Pratt|KS
+Seward County Community College|Liberal|KS
+Simmons College of Kentucky|Louisville|KY
+Baton Rouge Community College|Baton Rouge|LA
+Bossier Parish Community College|Bossier City|LA
+Delgado Community College|New Orleans|LA
+Southern University at Shreveport|Shreveport|LA
+LSU Eunice|Eunice|LA
+Allegany College of Maryland|Cumberland|MD
+Carroll Community College|Westminster|MD
+Chesapeake College|Wye Mills|MD
+Garrett College|McHenry|MD
+Frederick Community College|Frederick|MD
+Hagerstown Community College|Hagerstown|MD
+Harford Community College|Bel Air|MD
+Montgomery College|Rockville|MD
+Coahoma Community College|Clarksdale|MS
+Copiah-Lincoln Community College|Wesson|MS
+East Central Community College|Decatur|MS
+East Mississippi Community College|Scooba|MS
+Hinds Community College|Raymond|MS
+Holmes Community College|Goodman|MS
+Itawamba Community College|Fulton|MS
+Jones College|Ellisville|MS
+Meridian Community College|Meridian|MS
+Mississippi Delta Community College|Moorhead|MS
+Mississippi Gulf Coast Community College|Perkinston|MS
+Northeast Mississippi Community College|Booneville|MS
+Northwest Mississippi Community College|Senatobia|MS
+Pearl River Community College|Poplarville|MS
+Southwest Mississippi Community College|Summit|MS
+Crowder College|Neosho|MO
+Mineral Area College|Park Hills|MO
+Missouri State University–West Plains|West Plains|MO
+Moberly Area Community College|Moberly|MO
+State Fair Community College|Sedalia|MO
+Three Rivers College|Poplar Bluff|MO
+St. Charles Community College|Cottleville|MO
+Dawson Community College|Glendive|MT
+Little Big Horn College|Crow Agency|MT
+Miles Community College|Miles City|MT
+McCook Community College|McCook|NE
+North Platte Community College|North Platte|NE
+Northeast Community College|Norfolk|NE
+Western Nebraska Community College|Scottsbluff|NE
+College of Southern Nevada|Henderson|NV
+Western Nevada College|Carson City|NV
+Eastern New Mexico University–Ruidoso|Ruidoso|NM
+New Mexico Junior College|Hobbs|NM
+New Mexico Military Institute|Roswell|NM
+Mesalands Community College|Tucumcari|NM
+Monroe University|New Rochelle|NY
+Brunswick Community College|Bolivia|NC
+Cape Fear Community College|Wilmington|NC
+Guilford Technical Community College|Jamestown|NC
+Lenoir Community College|Kinston|NC
+Louisburg College|Louisburg|NC
+Pitt Community College|Winterville|NC
+Roanoke-Chowan Community College|Ahoskie|NC
+Rockingham Community College|Wentworth|NC
+Surry Community College|Dobson|NC
+Wake Technical Community College|Raleigh|NC
+Wilkes Community College|Wilkesboro|NC
+Gaston College|Dallas|NC
+Lake Region State College|Devils Lake|ND
+North Dakota State College of Science|Wahpeton|ND
+Williston State College|Williston|ND
+Hocking College|Nelsonville|OH
+Carl Albert State College|Poteau|OK
+Connors State College|Warner|OK
+Eastern Oklahoma State College|Wilburton|OK
+Murray State College|Tishomingo|OK
+Northeastern Oklahoma A&M College|Miami|OK
+Northern Oklahoma College Enid|Enid|OK
+Northern Oklahoma College Tonkawa|Tonkawa|OK
+Redlands Community College|El Reno|OK
+Seminole State College (OK)|Seminole|OK
+Western Oklahoma State College|Altus|OK
+Lackawanna College|Scranton|PA
+Aiken Technical College|Graniteville|SC
+Clinton College|Rock Hill|SC
+Denmark Technical College|Denmark|SC
+University of South Carolina Lancaster|Lancaster|SC
+University of South Carolina Salkehatchie|Allendale|SC
+University of South Carolina Sumter|Sumter|SC
+Chattanooga State Community College|Chattanooga|TN
+Cleveland State Community College|Cleveland|TN
+Columbia State Community College|Columbia|TN
+Dyersburg State Community College|Dyersburg|TN
+Jackson State Community College|Jackson|TN
+Motlow State Community College|Lynchburg|TN
+Pellissippi State Community College|Knoxville|TN
+Roane State Community College|Harriman|TN
+Southwest Tennessee Community College|Memphis|TN
+Volunteer State Community College|Gallatin|TN
+Walters State Community College|Morristown|TN
+Angelina College|Lufkin|TX
+Blinn College|Brenham|TX
+Clarendon College|Clarendon|TX
+Cisco College|Cisco|TX
+Coastal Bend College|Beeville|TX
+Collin College|McKinney|TX
+Frank Phillips College|Borger|TX
+Grayson College|Denison|TX
+Hill College|Hillsboro|TX
+Howard College|Big Spring|TX
+Jacksonville College|Jacksonville|TX
+Kilgore College|Kilgore|TX
+Lee College|Baytown|TX
+McLennan Community College|Waco|TX
+Midland College|Midland|TX
+Navarro College|Corsicana|TX
+Northeast Texas Community College|Mount Pleasant|TX
+Odessa College|Odessa|TX
+Panola College|Carthage|TX
+Paris Junior College|Paris|TX
+Ranger College|Ranger|TX
+San Jacinto College|Pasadena|TX
+South Plains College|Levelland|TX
+Southwestern Christian College|Terrell|TX
+Temple College|Temple|TX
+Texas Southmost College|Brownsville|TX
+Trinity Valley Community College|Athens|TX
+Tyler Junior College|Tyler|TX
+Western Texas College|Snyder|TX
+Wharton County Junior College|Wharton|TX
+Salt Lake Community College|Salt Lake City|UT
+Snow College|Ephraim|UT
+Utah State University Eastern|Price|UT
+Big Bend Community College|Moses Lake|WA
+Pacific Northwest Christian College|Kennewick|WA
+Potomac State College of West Virginia University|Keyser|WV
+Casper College|Casper|WY
+Central Wyoming College|Riverton|WY
+Eastern Wyoming College|Torrington|WY
+Gillette College|Gillette|WY
+Laramie County Community College|Cheyenne|WY
+Northwest College|Powell|WY
+Sheridan College|Sheridan|WY
+Western Wyoming Community College|Rock Springs|WY

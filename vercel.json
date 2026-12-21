@@ -1,5 +1,5 @@
 {
-  "buildCommand": "mkdir -p dist && sed -e \"s|YOUR_SUPABASE_URL|$SUPABASE_URL|\" -e \"s|YOUR_SUPABASE_ANON_KEY|$SUPABASE_ANON_KEY|\" index.html > dist/index.html",
+  "buildCommand": "mkdir -p dist && sed -e \"s|YOUR_SUPABASE_URL|$SUPABASE_URL|\" -e \"s|YOUR_SUPABASE_ANON_KEY|$SUPABASE_ANON_KEY|\" -e \"s|YOUR_SCORECARD_KEY|$SCORECARD_API_KEY|\" index.html > dist/index.html",
   "outputDirectory": "dist",
   "headers": [
     { "source": "/(.*)", "headers": [
