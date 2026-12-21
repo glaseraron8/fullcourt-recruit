@@ -379,7 +379,7 @@ function det(i){cl();const x=DB[i],n=x[0],I=(S.info||{})[n]||{},d=I.sc||{},B=BBR
  const grad=d.grad!=null?fP(d.grad)+(d.deg==3||d.deg==4?" within 6 years":" within 3 years"):null;
  const est=d.coa!=null&&d.net!=null?fM(d.coa-d.net)+" per year (estimate: cost of attendance minus average net price)":null;
  const au={
-  loc:[n+", "+((x[4]?x[4]+", ":"")+(x[3]||"")),"Entered from the official school list"],
+  loc:[n+", "+(((d.city||x[4])?(d.city||x[4])+", ":"")+(d.st||x[3]||"")),"Entered from the official school list"],
   div:[B.lv,"Level rule"],
   maj:[d.prog&&d.prog.length?d.prog.map(p=>p[0]+" "+Math.round(p[1]*100)+"%").join(", "):null,"College Scorecard (share of degrees by field)"],
   enr:[d.size!=null?fN(d.size)+" undergraduates":null,"College Scorecard"],
@@ -391,7 +391,7 @@ function det(i){cl();const x=DB[i],n=x[0],I=(S.info||{})[n]||{},d=I.sc||{},B=BBR
   ath:[B.aid,"Level rule (confirm with the program)"],
   elg:[B.elig,"Level rule"],
   conf:[x[2],"Entered from the official school list"],
-  camp:[[loc,(x[4]?x[4]+", ":"")+(x[3]||"")].filter(Boolean).join(" · "),"College Scorecard"],
+  camp:[[loc,((d.city||x[4])?(d.city||x[4])+", ":"")+(d.st||x[3]||"")].filter(Boolean).join(" · "),"College Scorecard"],
   ret:[fP(d.ret)?fP(d.ret)+" return after year one":null,"College Scorecard"],
   earn:[fM(d.earn)?fM(d.earn)+" median, 10 years after entry":null,"College Scorecard"]
  };
@@ -420,7 +420,7 @@ function det(i){cl();const x=DB[i],n=x[0],I=(S.info||{})[n]||{},d=I.sc||{},B=BBR
  const ownL={1:"Public",2:"Private",3:"Private for-profit"}[d.own]||"";
  const dm=document.createElement("div");dm.id="md";dm.style.cssText="position:fixed;inset:0;background:rgba(0,0,0,.78);overflow:auto;z-index:20;padding:20px;color:var(--tx)";
  dm.innerHTML=`<div class="card" style="max-width:900px;margin:auto;clip-path:none"><div style="display:flex;justify-content:space-between;gap:10px"><h2 style="margin:0">${esc(n)}</h2><button class="btn g s" onclick="cl()">Close</button></div>
- <p><span class="tag">${esc(B.lv||x[1])}</span> <span class="tag">${esc(x[2])}</span> <span class="tag">${esc((x[4]?x[4]+", ":"")+(x[3]||"—"))}</span>${d.url?` <a href="https://${esc(String(d.url).replace(/^https?:\/\//,""))}" target="_blank" rel="noopener">school website ↗</a>`:""}${d.id?` · <a href="https://collegescorecard.ed.gov/school/?${d.id}" target="_blank" rel="noopener">College Scorecard ↗</a>`:""}</p>
+ <p><span class="tag">${esc(B.lv||x[1])}</span> <span class="tag">${esc(x[2])}</span> <span class="tag">${esc(((d.city||x[4])?(d.city||x[4])+", ":"")+(d.st||x[3]||"—"))}</span>${d.url?` <a href="https://${esc(String(d.url).replace(/^https?:\/\//,""))}" target="_blank" rel="noopener">school website ↗</a>`:""}${d.id?` · <a href="https://collegescorecard.ed.gov/school/?${d.id}" target="_blank" rel="noopener">College Scorecard ↗</a>`:""}</p>
  <div class="note"><b>${got} of ${tot}</b> fields filled. Only fields with sourced data are shown. Green “Verified” fields come from federal data or the school’s official pages. Fields with no verified data are tucked into “add your own” at the bottom of each section, so nothing is guessed.</div>${st}
  <div class="grid" style="margin:8px 0">${T("Acceptance rate",fP(d.adm)||(open?"Open admission":null))}${T("Avg SAT",d.sat!=null?String(Math.round(d.sat)):null)}${T("ACT (middle 50%)",d.act1!=null?d.act1+"–"+d.act3:null)}${T("Graduation rate",fP(d.grad))}${T("Retention rate",fP(d.ret))}${T("Enrollment",fN(d.size))}${T("Tuition (in-state)",fM(d.tin))}${T("Tuition (out-of-state)",fM(d.tout))}${T("Room and board",fM(d.rb))}${T("Cost of attendance",fM(d.coa))}${T("Avg net price",fM(d.net))}${T("Earnings (10 yrs)",fM(d.earn))}</div>
  ${body}
