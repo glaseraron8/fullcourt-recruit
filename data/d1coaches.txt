@@ -1,0 +1,365 @@
+Abilene Christian Wildcats|Brette Tanner
+Air Force Falcons|Joe Crispin
+Akron Zips|Dustin Ford
+Alabama Crimson Tide|Nate Oats
+Alabama A&M Bulldogs|Donte Jackson
+Alabama State Hornets|Chris Wright
+Albany Great Danes|Dwayne Killings
+Alcorn State Braves|Jake Morton
+American Eagles|Duane Simpkins
+Appalachian State Mountaineers|Dustin Kerns
+Arizona Wildcats|Tommy Lloyd
+Arizona State Sun Devils|Randy Bennett
+Arkansas Razorbacks|John Calipari
+Arkansas–Pine Bluff Golden Lions|Solomon Bozeman
+Arkansas State Red Wolves|Ryan Pannone
+Army Black Knights|Kevin Kuwik
+Auburn Tigers|Steven Pearl
+Austin Peay Governors|Corey Gipson
+Ball State Cardinals|Chris Capko
+Baylor Bears|Scott Drew
+Bellarmine Knights|Doug Davenport
+Belmont Bruins|Evan Bradds
+Bethune-Cookman Wildcats|Reggie Theus
+Binghamton Bearcats|Levell Sanders
+Boise State Broncos|Leon Rice
+Boston College Eagles|Luke Murray
+Boston University Terriers|Joe Jones
+Bowling Green Falcons|Todd Simon
+Bradley Braves|Brian Wardle
+Brown Bears|Eric Reveno
+Bryant Bulldogs|Jamion Christian
+Bucknell Bison|John Griffin III
+Buffalo Bulls|George Halcovage
+Butler Bulldogs|Ronald Nored
+BYU Cougars|Kevin Young
+Cal Poly Mustangs|Mike DeGeorge
+Cal State Bakersfield Roadrunners|Todd Lee
+Cal State Fullerton Titans|Dedrique Taylor
+Cal State Northridge Matadors|Andy Newman
+California Golden Bears|Mark Madsen
+California Baptist Lancers|Kyle Getter
+Campbell Fighting Camels|Jimmie Williams
+Canisius Golden Griffins|Jim Christian
+Central Arkansas Bears|John Shulman
+Central Connecticut Blue Devils|Patrick Sellers
+Central Michigan Chippewas|Andy Bronkema
+Charleston Cougars|John Groce
+Charleston Southern Buccaneers|Saah Nimley
+Charlotte 49ers|Wes Miller
+Chattanooga Mocs|Dan Earl
+Chicago State Cougars|Landon Bussie
+Cincinnati Bearcats|Jerrod Calhoun
+The Citadel Bulldogs|Ed Conroy
+Clemson Tigers|Brad Brownell
+Cleveland State Vikings|Rob Summers
+Coastal Carolina Chanticleers|Justin Gray
+Colgate Raiders|Matt Langel
+Colorado Buffaloes|Tad Boyle
+Colorado State Rams|Ali Farokhmanesh
+Columbia Lions|Kevin Hovde
+Coppin State Eagles|Larry Stewart
+Cornell Big Red|Jon Jaques
+Creighton Bluejays|Alan Huss
+Dartmouth Big Green|Brett MacConnell
+Davidson Wildcats|Matt McKillop
+Dayton Flyers|Anthony Grant
+Delaware Fightin' Blue Hens|Martin Ingelsby
+Delaware State Hornets|Stan Waterman
+Denver Pioneers|Tim Bergstraser
+DePaul Blue Demons|Chris Holtmann
+Detroit Mercy Titans|Mark Montgomery
+Drake Bulldogs|Eric Henderson
+Drexel Dragons|Zach Spiker
+Duke Blue Devils|Jon Scheyer
+Duquesne Dukes|Dru Joyce III
+East Carolina Pirates|Michael Schwartz
+East Tennessee State Buccaneers|Brooks Savage
+East Texas A&M Lions|Jaret von Rosenberg
+Eastern Illinois Panthers|Marty Simmons
+Eastern Kentucky Colonels|A. W. Hamilton
+Eastern Michigan Eagles|Billy Donlon
+Eastern Washington Eagles|Dan Monson
+Elon Phoenix|Billy Taylor
+Evansville Purple Aces|David Ragland
+Fairfield Stags|Chris Casey
+Fairleigh Dickinson Knights|Jack Castleberry
+FIU Panthers|Joey Cantens
+Florida Gators|Todd Golden
+Florida A&M Rattlers|Charlie Ward
+Florida Atlantic Owls|John Jakus
+Florida Gulf Coast Eagles|Pat Chambers
+Florida State Seminoles|Luke Loucks
+Fordham Rams|Mike Magpayo
+Fresno State Bulldogs|Vance Walberg
+Furman Paladins|Bob Richey
+Gardner–Webb Runnin' Bulldogs|Jeremy Luther
+George Mason Patriots|Tony Skinn
+George Washington Revolutionaries|Chris Caputo
+Georgetown Hoyas|Ed Cooley
+Georgia Bulldogs|Mike White
+Georgia Southern Eagles|Charlie Henry
+Georgia State Panthers|Jon Cremins
+Georgia Tech Yellow Jackets|Scott Cross
+Gonzaga Bulldogs|Mark Few
+Grambling State Tigers|Patrick Crarey II
+Grand Canyon Antelopes|Bryce Drew
+Green Bay Phoenix|Doug Gottlieb
+Hampton Pirates|Ivan Thomas
+Harvard Crimson|Tommy Amaker
+Hawaii Rainbow Warriors|Eran Ganot
+High Point Panthers|Flynn Clayman
+Hofstra Pride|Speedy Claxton
+Holy Cross Crusaders|Dave Paulsen
+Houston Cougars|Kelvin Sampson
+Houston Christian Huskies|Craig Doty
+Howard Bison|Kenny Blakeney
+Idaho Vandals|Alex Pribble
+Idaho State Bengals|Ryan Looney
+Illinois Fighting Illini|Brad Underwood
+Illinois State Redbirds|Ryan Pedon
+Incarnate Word Cardinals|Shane Heirman
+Indiana Hoosiers|Darian DeVries
+Indiana State Sycamores|Matthew Graves
+Iona Gaels|Dan Geriot
+Iowa Hawkeyes|Ben McCollum
+Iowa State Cyclones|T. J. Otzelberger
+IU Indy Jaguars|Ben Howlett
+Jackson State Tigers|Trey Johnson
+Jacksonville Dolphins|Jordan Mincy
+Jacksonville State Gamecocks|Ray Harper
+James Madison Dukes|Preston Spradlin
+Kansas Jayhawks|Bill Self
+Kansas City Roos|Mark Turgeon
+Kansas State Wildcats|Casey Alexander
+Kennesaw State Owls|Antoine Pettway
+Kent State Golden Flashes|Rob Senderoff
+Kentucky Wildcats|Mark Pope
+La Salle Explorers|Darris Nichols
+Lafayette Leopards|Mike McGarvey
+Lamar Cardinals|Jordan Fee
+Le Moyne Dolphins|Nate Champion
+Lehigh Mountain Hawks|Brett Reed
+Liberty Flames|Ritchie McKay
+Lindenwood Lions|Kyle Gerdeman
+Lipscomb Bisons|Kevin Carroll
+Little Rock Trojans|Travis Ford
+LIU Sharks|Rod Strickland
+Long Beach State Beach|Chris Acker
+Longwood Lancers|Ronnie Thomas
+Louisiana Ragin' Cajuns|Quannas White
+Louisiana–Monroe Warhawks|Ryan Cross
+Louisiana Tech Bulldogs|Talvin Hester
+Louisville Cardinals|Pat Kelsey
+Loyola Chicago Ramblers|Drew Valentine
+Loyola (Maryland) Greyhounds|Josh Loeffler
+Loyola Marymount Lions|Stan Johnson
+LSU Tigers|Will Wade
+LSU New Orleans Privateers|Stacy Hollowell
+Maine Black Bears|Chris Markwood
+Manhattan Jaspers|John Gallagher
+Marist Red Foxes|John Dunne
+Marquette Golden Eagles|Shaka Smart
+Marshall Thundering Herd|Cornelius Jackson
+Maryland Terrapins|Buzz Williams
+Maryland Eastern Shore Hawks|Cleo Hill Jr.
+McNeese Cowboys|Bill Armstrong
+Memphis Tigers|Penny Hardaway
+Mercer Bears|Ryan Ridder
+Mercyhurst Lakers|Gary Manchel
+Merrimack Warriors|Joe Gallo
+Miami Hurricanes|Jai Lucas
+Miami RedHawks|Travis Steele
+Michigan Wolverines|Mike Boynton
+Michigan State Spartans|Tom Izzo
+Middle Tennessee Blue Raiders|Nick McDevitt
+Milwaukee Panthers|Bart Lundy
+Minnesota Golden Gophers|Niko Medved
+Mississippi State Bulldogs|Chris Jans
+Mississippi Valley State Delta Devils|Mike Davis
+Missouri Tigers|Dennis Gates
+Missouri State Bears|Cuonzo Martin
+Monmouth Hawks|King Rice
+Montana Grizzlies|Travis DeCuire
+Montana State Bobcats|Matt Logie
+Morehead State Eagles|Jonathan Mattox
+Morgan State Bears|Kevin Broadus
+Mount St. Mary's Mountaineers|Donny Lind
+Murray State Racers|Ryan Miller
+Navy Midshipmen|Jon Perry
+NC State Wolfpack|Justin Gainey
+Nebraska Cornhuskers|Fred Hoiberg
+Nevada Wolf Pack|Steve Alford
+New Hampshire Wildcats|Nathan Davis
+New Haven Chargers|Ted Hotaling
+New Mexico Lobos|Eric Olen
+New Mexico State Aggies|Jason Hooten
+Niagara Purple Eagles|Greg Paulus
+Nicholls Colonels|Darion Brown
+NJIT Highlanders|Grant Billmeier
+Norfolk State Spartans|Robert Jones
+North Alabama Lions|Tony Pujol
+North Carolina Tar Heels|Michael Malone
+North Carolina A&T Aggies|Monté Ross
+North Carolina Central Eagles|LeVelle Moton
+North Dakota Fighting Hawks|Paul Sather
+North Dakota State Bison|David Richman
+North Florida Ospreys|Bobby Kennen
+North Texas Mean Green|Daniyal Robinson
+Northeastern Huskies|Bill Coen
+Northern Arizona Lumberjacks|Shane Burcar
+Northern Colorado Bears|Steve Smiley
+Northern Illinois Huskies|Matt Majkrzak
+Northern Iowa Panthers|Kyle Green
+Northern Kentucky Norse|Darrin Horn
+Northwestern Wildcats|Chris Collins
+Northwestern State Demons|Rick Cabrera
+Notre Dame Fighting Irish|Micah Shrewsberry
+Oakland Golden Grizzlies|Greg Kampe
+Ohio Bobcats|Jeff Boals
+Ohio State Buckeyes|Jake Diebler
+Oklahoma Sooners|Porter Moser
+Oklahoma State Cowboys|Steve Lutz
+Old Dominion Monarchs|Mike Jones
+Ole Miss Rebels|Chris Beard
+Omaha Mavericks|Chris Crutchfield
+Oral Roberts Golden Eagles|Kory Barnett
+Oregon Ducks|Dana Altman
+Oregon State Beavers|Justin Joyner
+Pacific Tigers|Dave Smart
+Penn Quakers|Fran McCaffery
+Penn State Nittany Lions|Mike Rhoades
+Pepperdine Waves|Griff Aldrich
+Pittsburgh Panthers|Jeff Capel III
+Portland Pilots|Shantay Legans
+Portland State Vikings|Jase Coburn
+Prairie View A&M Panthers|Byron Smith
+Presbyterian Blue Hose|Quinton Ferrell
+Princeton Tigers|Mitch Henderson
+Providence Friars|Bryan Hodgson
+Purdue Boilermakers|Matt Painter
+Purdue Fort Wayne Mastodons|Jon Coffman
+Queens Royals|Grant Leonard
+Quinnipiac Bobcats|Tom Pecora
+Radford Highlanders|Zach Chu
+Rhode Island Rams|Archie Miller
+Rice Owls|Rob Lanier
+Richmond Spiders|Chris Mooney
+Rider Broncs|Kevin Baggett
+Robert Morris Colonials|Andrew Toole
+Rutgers Scarlet Knights|Steve Pikiell
+Sacramento State Hornets|Mike Bibby
+Sacred Heart Pioneers|Anthony Latina
+St. Bonaventure Bonnies|Mike MacDonald
+St. John's Red Storm|Rick Pitino
+Saint Joseph's Hawks|Steve Donahue
+Saint Louis Billikens|Josh Schertz
+Saint Mary's Gaels|Mickey McConnell
+Saint Peter's Peacocks|Bashir Mason
+St. Thomas Tommies|John Tauer
+Sam Houston Bearkats|Chris Mudge
+Samford Bulldogs|Lennie Acuff
+San Diego Toreros|JR Blount
+San Diego State Aztecs|Brian Dutcher
+San Francisco Dons|Chris Gerlufsen
+San Jose State Spartans|Tim Miles
+Santa Clara Broncos|Herb Sendek
+Seattle Redhawks|Chris Victor
+Seton Hall Pirates|Shaheen Holloway
+Siena Saints|Nevada Smith
+SIU Edwardsville Cougars|Brian Barone
+SMU Mustangs|Andy Enfield
+South Alabama Jaguars|Richie Riley
+South Carolina Gamecocks|Lamont Paris
+South Carolina State Bulldogs|Erik Martin
+South Carolina Upstate Spartans|Marty Richter
+South Dakota Coyotes|Eric Peterson
+South Dakota State Jackrabbits|Bryan Petersen
+South Florida Bulls|Chris Mack
+Southeast Missouri Redhawks|Brad Korn
+Southeastern Louisiana Lions|David Kiefer
+Southern Jaguars|Kevin Johnson
+Southern Illinois Salukis|Scott Nagy
+Southern Indiana Screaming Eagles|Stan Gouard
+Southern Miss Golden Eagles|Jay Ladner
+Southern Utah Thunderbirds|Rob Jeter
+Stanford Cardinal|Kyle Smith
+Stephen F. Austin Lumberjacks|Matt Braeuer
+Stetson Hatters|Donnie Jones
+Stonehill Skyhawks|Chris Kraus
+Stony Brook Seawolves|Geno Ford
+Syracuse Orange|Gerry McNamara
+Tarleton State Texans|Eric Haut
+TCU Horned Frogs|Jamie Dixon
+Temple Owls|Adam Fisher
+Tennessee Volunteers|Rick Barnes
+Tennessee State Tigers|Nolan Smith
+Tennessee Tech Golden Eagles|Tobin Anderson
+Texas Longhorns|Sean Miller
+Texas A&M Aggies|Bucky McMillan
+Texas A&M–Corpus Christi Islanders|Jim Shaw
+Texas Southern Tigers|Corey Lowery
+Texas State Bobcats|Terrence Johnson
+Texas Tech Red Raiders|Grant McCasland
+Toledo Rockets|Tod Kowalczyk
+Towson Tigers|Pat Skerry
+Troy Trojans|Adam Howard
+Tulane Green Wave|Ron Hunter
+Tulsa Golden Hurricane|Eric Konkol
+UAB Blazers|Andy Kennedy
+UC Davis Aggies|Jim Les
+UC Irvine Anteaters|Russell Turner
+UC Riverside Highlanders|Gus Argenal
+UC San Diego Tritons|Clint Allard
+UC Santa Barbara Gauchos|Joe Pasternack
+UCF Knights|Johnny Dawkins
+UCLA Bruins|Mick Cronin
+UConn Huskies|Dan Hurley
+UIC Flames|Robert Ehsan
+UMass Minutemen|Frank Martin
+UMass Lowell River Hawks|Pat Duquette
+UMBC Retrievers|Jim Ferry
+UNC Asheville Bulldogs|Mike Morrell
+UNC Greensboro Spartans|Jerod Haase
+UNC Wilmington Seahawks|Takayo Siddle
+UNLV Runnin' Rebels|Josh Pastner
+USC Trojans|Eric Musselman
+UT Arlington Mavericks|K. T. Turner
+UT Martin Skyhawks|Jeremy Shulman
+Utah Utes|Alex Jensen
+Utah State Aggies|Ben Jacobson
+Utah Tech Trailblazers|Jon Judkins
+Utah Valley Wolverines|Todd Phillips
+UTEP Miners|Joe Golding
+UTRGV Vaqueros|Brandon Chambers
+UTSA Roadrunners|Austin Claunch
+Valparaiso Beacons|Roger Powell
+Vanderbilt Commodores|Mark Byington
+VCU Rams|Phil Martelli Jr.
+Vermont Catamounts|John Becker
+Villanova Wildcats|Kevin Willard
+Virginia Cavaliers|Ryan Odom
+Virginia Tech Hokies|Mike Young
+VMI Keydets|Andrew Wilson
+Wagner Seahawks|Dwan McMillan
+Wake Forest Demon Deacons|Steve Forbes
+Washington Huskies|Danny Sprinkle
+Washington State Cougars|David Riley
+Weber State Wildcats|Kaleb Canales
+West Florida Argonauts|Tanner Smith
+West Georgia Wolves|Dave Moore
+West Virginia Mountaineers|Ross Hodge
+Western Carolina Catamounts|Tim Craft
+Western Illinois Leathernecks|Chad Boudreau
+Western Kentucky Hilltoppers|Hank Plona
+Western Michigan Broncos|Kahil Fennell
+Wichita State Shockers|Paul Mills
+William & Mary Tribe|Brian Earl
+Winthrop Eagles|Mark Prosser
+Wisconsin Badgers|Greg Gard
+Wofford Terriers|Kevin Giltner
+Wright State Raiders|Clint Sargent
+Wyoming Cowboys|Sundance Wicks
+Xavier Musketeers|Richard Pitino
+Yale Bulldogs|James Jones
+Youngstown State Penguins|Ethan Faulkner
