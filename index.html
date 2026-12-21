@@ -373,7 +373,7 @@ function si(i,k,v){const n=DB[i][0];S.info=S.info||{};(S.info[n]=S.info[n]||{})[
 function det(i){cl();const x=DB[i],n=x[0],I=(S.info||{})[n]||{},d=I.sc||{},B=BBR[bbKey(x)]||{lv:x[1],aid:"Confirm with the program",elig:"",tip:""};
  const g=s=>"https://www.google.com/search?q="+encodeURIComponent(n+" "+s);
  const T=(l,v)=>`<div class="card stat" style="margin:0"><b style="font-size:${String(v||"").length>14?17:26}px">${v?esc(v):"—"}</b><span>${l}</span></div>`;
- const loc=d.loc!=null?({1:"City",2:"Suburb",3:"Town",4:"Rural"}[Math.floor(d.loc/10)]||""):"";
+ const loc=d.loc!=null?({11:"Large city",12:"Midsize city",13:"Small city",21:"Large suburb",22:"Midsize suburb",23:"Small suburb",31:"Town on the edge of a city",32:"Distant town",33:"Remote town",41:"Rural area near a city",42:"Distant rural area",43:"Remote rural area"}[Number(d.loc)]||""):"";
  const open=d.id&&d.adm==null&&(d.deg==1||d.deg==2);
  const sat=d.sat!=null?Math.round(d.sat)+(d.erw1!=null?" (middle 50%: "+(d.erw1+d.m1)+"–"+(d.erw3+d.m3)+")":""):null;
  const grad=d.grad!=null?fP(d.grad)+(d.deg==3||d.deg==4?" within 6 years":" within 3 years"):null;
