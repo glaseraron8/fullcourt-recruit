@@ -124,7 +124,7 @@ function showAuth0(m){let a=$("au");if(!a){a=document.createElement("div");a.id=
  <div><h2>Your path to the <em>next level</em>, organized.</h2><div class="fs"><div><b>D-I • II • III</b><span>Programs to research</span></div><div><b>23</b><span>Recruiting stages</span></div><div><b>1</b><span>Place for every coach</span></div></div></div>
  <small class="sub" style="position:relative">Built for high school men’s basketball recruits.</small></div>
  <div class="auR"><div class="bx" onkeydown="if(event.key=='Enter')doAuth('${m}')"><h1>${up?"Create account":"Sign in"}</h1><p class="sub">${up?"Start organizing your recruiting.":"Welcome back. Pick up where you left off."}</p>
- <label>Email</label><input id="ae" type="email" autocomplete="email"><label>Password</label><input id="ap" type="password" autocomplete="${up?"new-password":"current-password"}">${up?'<label>Confirm password</label><input id="ap2" type="password" autocomplete="new-password">':""}
+ <label>Email</label><input id="ae" type="email" autocomplete="email"><label>Password</label><input id="ap" type="password" autocomplete="${up?"new-password":"current-password"}"><label style="text-transform:none;letter-spacing:0;display:flex;gap:6px;align-items:center;margin:6px 0 0"><input type="checkbox" style="width:auto" onchange="for(const i of document.querySelectorAll('#ap,#ap2'))i.type=this.checked?'text':'password'">Show password</label>${up?'<label>Confirm password</label><input id="ap2" type="password" autocomplete="new-password">':""}
  <div class="er" id="aer"></div><button class="btn" style="width:100%" onclick="doAuth('${m}')">${up?"Create account":"Sign in"}</button>
  <p class="sub" style="margin-top:16px">${up?"Already have an account?":"New here?"} <button class="lnk" onclick="showAuth('${up?"in":"up"}')">${up?"Sign in":"Create an account"}</button></p>
  <small class="sub">Your account is protected by secure email sign-in.</small></div></div>`}
@@ -133,19 +133,39 @@ function showAuth(m){showAuth0(m=="up"?"up":"in");const b=document.querySelector
  if(m=="reset"){b.innerHTML='<h1>Reset password</h1><p class="sub">Enter your email and we\u2019ll send a reset link.</p><label>Email</label><input id="ae" type="email"><div class="er" id="aer"></div><button class="btn" style="width:100%" onclick="doReset()">Send reset link</button><p class="sub" style="margin-top:16px"><button class="lnk" onclick="showAuth(\'in\')">Back to sign in</button></p>';b.onkeydown=e=>{if(e.key=="Enter")doReset()}}
  if(m=="newpw"){b.innerHTML='<h1>Choose a new password</h1><label>New password</label><input id="ap" type="password" autocomplete="new-password"><label>Confirm password</label><input id="ap2" type="password" autocomplete="new-password"><div class="er" id="aer"></div><button class="btn" style="width:100%" onclick="doNewPw()">Save password</button>';b.onkeydown=e=>{if(e.key=="Enter")doNewPw()}}}
 const ok=(t)=>{const e=$("aer");e.style.color="#15803d";e.textContent=t},bad=(t)=>{const e=$("aer");e.style.color="";e.textContent=t};
-async function doAuth(m){const e=$("ae").value.trim().toLowerCase(),pw=$("ap").value;bad("");
+let BUSY=false;
+function friendly(er){const m=String(er&&er.message||"").toLowerCase(),c=(er&&(er.code||er.error_code))||"",st=er&&er.status;
+ if(c=="over_email_send_rate_limit"||c=="over_request_rate_limit"||/rate limit|too many/.test(m)||st==429)return "Too many emails were sent from this site recently, so the email service paused. Wait about an hour and try again, or ask the site owner to turn off email confirmation.";
+ if(c=="email_not_confirmed"||/not confirmed/.test(m))return "Your email isn\u2019t confirmed yet. Open the confirmation link we emailed you, then sign in.";
+ if(c=="invalid_credentials"||/invalid login/.test(m))return "That email and password don\u2019t match an account. Check for typos, or create an account if you haven\u2019t yet.";
+ if(c=="user_already_exists"||/already registered|already exists/.test(m))return "An account with this email already exists. Sign in instead.";
+ if(c=="weak_password"||(/password/.test(m)&&/weak|short|least/.test(m)))return "Choose a stronger password (at least 8 characters).";
+ if(c=="signup_disabled")return "New sign-ups are turned off for this site.";
+ if(/failed to fetch|network|load failed/.test(m))return "Couldn\u2019t reach the server. Check your connection and try again.";
+ return (er&&er.message)||"Something went wrong. Try again."}
+function resendBtn(e){const x=$("aer");x.insertAdjacentHTML("afterend",'<p class="sub" id="rsd" style="margin:0 0 8px"><button class="lnk" onclick="resend(\''+esc(e)+'\')">Resend confirmation email</button></p>')}
+async function resend(e){const r=document.getElementById("rsd");if(r)r.remove();const x=await SB.auth.resend({type:"signup",email:e,options:{emailRedirectTo:location.origin+location.pathname}});if(x.error)bad(friendly(x.error));else ok("Confirmation email sent to "+e+".")}
+async function doAuth(m){if(BUSY)return;const e=$("ae").value.trim().toLowerCase(),pw=$("ap").value;bad("");const o=document.getElementById("rsd");if(o)o.remove();
  if(!SB){bad("Sign-in isn\u2019t configured yet. Follow SETUP.md.");return}
  if(!/^\S+@\S+\.\S+$/.test(e)){bad("Enter a valid email address.");return}
  if(pw.length<8){bad("Password must be at least 8 characters.");return}
- if(m=="up"){if(pw!=$("ap2").value){bad("Passwords don\u2019t match.");return}
-  const r=await SB.auth.signUp({email:e,password:pw,options:{emailRedirectTo:location.origin+location.pathname}});
-  if(r.error){bad(r.error.message);return}
-  if(!r.data.session){ok("Account created. Check your email to confirm it, then sign in.");return}
-  enter(r.data.user)}
- else{const r=await SB.auth.signInWithPassword({email:e,password:pw});
-  if(r.error){bad(/invalid/i.test(r.error.message)?"Email or password is incorrect.":r.error.message);return}enter(r.data.user)}}
+ if(m=="up"&&pw!=$("ap2").value){bad("Passwords don\u2019t match.");return}
+ BUSY=true;const bt=document.querySelector("#au .bx .btn");if(bt){bt.disabled=true;bt.textContent="Please wait\u2026"}
+ try{
+  if(m=="up"){
+   const r=await SB.auth.signUp({email:e,password:pw,options:{emailRedirectTo:location.origin+location.pathname}});
+   if(r.error){bad(friendly(r.error));return}
+   if(r.data.user&&Array.isArray(r.data.user.identities)&&r.data.user.identities.length===0){bad(friendly({code:"user_already_exists"}));return}
+   if(!r.data.session){ok("Account created. We emailed a confirmation link to "+e+". Open it, then come back and sign in.");return}
+   await enter(r.data.user)}
+  else{
+   const r=await SB.auth.signInWithPassword({email:e,password:pw});
+   if(r.error){bad(friendly(r.error));if(r.error.code=="email_not_confirmed"||/not confirmed/i.test(r.error.message||""))resendBtn(e);return}
+   await enter(r.data.user)}
+ }catch(x){bad(friendly(x))}
+ finally{BUSY=false;const b2=document.querySelector("#au .bx .btn");if(b2){b2.disabled=false;b2.textContent=m=="up"?"Create account":"Sign in"}}}
 async function doReset(){const e=$("ae").value.trim().toLowerCase();bad("");if(!SB)return bad("Sign-in isn\u2019t configured yet.");if(!/^\S+@\S+\.\S+$/.test(e))return bad("Enter a valid email address.");
- const r=await SB.auth.resetPasswordForEmail(e,{redirectTo:location.origin+location.pathname});if(r.error)bad(r.error.message);else ok("If that email has an account, a reset link is on its way.")}
+ const r=await SB.auth.resetPasswordForEmail(e,{redirectTo:location.origin+location.pathname});if(r.error)bad(friendly(r.error));else ok("If that email has an account, a reset link is on its way.")}
 async function doNewPw(){const pw=$("ap").value;bad("");if(pw.length<8)return bad("Password must be at least 8 characters.");if(pw!=$("ap2").value)return bad("Passwords don\u2019t match.");
  const r=await SB.auth.updateUser({password:pw});if(r.error)return bad(r.error.message);REC=false;history.replaceState(null,"",location.pathname);enter(r.data.user)}
 function boot(){document.documentElement.dataset.theme="dark";AFTER.say=AFTER_SAY;AFTER.comm=AFTER_COMM;
