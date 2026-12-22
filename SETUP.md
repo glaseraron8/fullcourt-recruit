@@ -23,3 +23,6 @@ School pages load SAT, acceptance rate, graduation rate and cost live from the U
 1. Get a free key at https://api.data.gov/signup (email only).
 2. In Vercel, add an environment variable `SCORECARD_API_KEY` with that key (Production), then redeploy.
 Without a key the site uses the shared `DEMO_KEY`, which is rate limited (about 30 requests per hour per visitor).
+
+## AI drafting (optional)
+"What Should I Say?" can write drafts with Claude instead of the built-in templates. In Vercel > Project > Settings > Environment Variables add `ANTHROPIC_API_KEY` (from console.anthropic.com, keep it secret), then redeploy. The `/api/draft` function only answers signed-in users. Without the key the app falls back to the templates.
