@@ -1,7 +1,7 @@
 # FullCourt Recruit: real sign-in with Supabase
 
 1. Create a free project at supabase.com.
-2. SQL Editor > New query > paste schema.sql > Run. This adds one new table with row-level security, so each user can only read and write their own data.
+2. SQL Editor > New query > paste schema.sql > Run. This adds one new table with row-level security, so each user can only read and write their own data. It also grants the signed-in role access to the table; without that grant, profiles never save or sync across devices.
 3. Project Settings > API: copy the Project URL and the anon public key. Open index.html and replace YOUR_SUPABASE_URL and YOUR_SUPABASE_ANON_KEY near the top of the script. (The anon key is meant to be public; never put the service_role key in this file.)
 4. Host index.html on any HTTPS static host (Netlify Drop, Vercel, GitHub Pages, Cloudflare Pages). Note the final site URL.
 5. Supabase > Authentication > URL Configuration: set Site URL to your site URL and add it under Redirect URLs. Password-reset and confirmation links need this.

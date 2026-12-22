@@ -9,6 +9,9 @@ create policy "own select" on public.recruit_data for select using (auth.uid() =
 create policy "own insert" on public.recruit_data for insert with check (auth.uid() = user_id);
 create policy "own update" on public.recruit_data for update using (auth.uid() = user_id) with check (auth.uid() = user_id);
 create policy "own delete" on public.recruit_data for delete using (auth.uid() = user_id);
+-- Table privileges: RLS only filters rows; the signed-in role still needs these grants or every call fails with "permission denied".
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.recruit_data to authenticated;
 
 -- Cache for verified coach lookups (written only by the coach-lookup Edge Function)
 create table if not exists public.coach_cache (
