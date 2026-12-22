@@ -148,7 +148,7 @@ a{color:#ffb070}a:hover{color:#fff}
 /* keep sign-in screen exactly as approved */
 .au .btn,.au .cta{transform:none;font-style:normal;background:var(--or);box-shadow:none;border-radius:3px;letter-spacing:.05em}
 @media(prefers-reduced-motion:reduce){main{animation:none}.card{transition:none}}
-.sres{position:absolute;left:0;right:0;top:100%;z-index:50;display:none;max-height:280px;overflow:auto;background:#14171c;border:1px solid #3a4150;border-radius:6px;box-shadow:0 8px 24px #0008}.sri{padding:9px 12px;cursor:pointer;border-bottom:1px solid #232834}.sri:hover{background:#243044}.sri small{opacity:.6;margin-left:6px}</style><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet"></head><body>
+.sres{position:absolute;left:0;right:0;top:100%;z-index:50;display:none;max-height:280px;overflow:auto;background:#14171c;border:1px solid #3a4150;border-radius:6px;box-shadow:0 8px 24px #0008}.sri{padding:9px 12px;cursor:pointer;border-bottom:1px solid #232834}.sri:hover{background:#243044}.sri small{opacity:.6;margin-left:6px}.sv{position:fixed;right:14px;bottom:12px;z-index:60;font:600 12px Barlow,sans-serif;padding:6px 12px;border-radius:999px;background:#0e1219ee;border:1px solid #2b3445;color:#9fb0c8;display:none;pointer-events:none}.sv[data-s=ok]{color:#5fd38d}.sv[data-s=err],.sv[data-s=load]{color:#ffb454;border-color:#6b4a14}</style><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet"></head><body>
 <nav id="nav"></nav><main id="v"></main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
@@ -171,7 +171,7 @@ const PRE={"Rochester":{full:"the University of Rochester",c:"Flockerzi",hl:"the
 let S={p:{},list:[],tab:"dash"};
 
 const DEF={first:"Aron",last:"Glaser",year:"2027",school:"William T. Dwyer High School",prog:"International Baccalaureate program",birth:"Budapest, Hungary",height:"6’3”",weight:"185",gpa:"4.7",phone:"561-360-0086",video:"https://www.youtube.com/watch?v=hxQKf8IpSKA&t=0s",strengths:"As a player, I’m someone who is willing to do all of the little things to help my team win. I play with a high motor on both the offensive and defensive ends of the floor, and I take pride in competing and making winning plays."};
-let UK="";const save=()=>{try{if(UK)localStorage.setItem(UK,JSON.stringify(S))}catch(e){}cloud();};
+let UK="";const save=()=>{try{S.ts=Date.now();if(UK)localStorage.setItem(UK,JSON.stringify(S))}catch(e){}cloud();};
 const $=id=>document.getElementById(id);
 const today=()=>new Date().toISOString().slice(0,10);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -181,14 +181,28 @@ const hx=async s=>[...new Uint8Array(await crypto.subtle.digest("SHA-256",new Te
 const users=()=>{try{return JSON.parse(localStorage.getItem(AK)||"{}")}catch(e){return{}}};
 const LOGO='<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity=".14"/><path d="M12 2.5v19M2.5 12h19M5 5.5c3.5 3.5 3.5 9.5 0 13M19 5.5c-3.5 3.5-3.5 9.5 0 13"/></svg>';
 const IC={dash:"M3 3h7v9H3zM14 3h7v5h-7zM14 12h7v9h-7zM3 16h7v5H3z",profile:"M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z",db:"M12 3c4.4 0 8 1.3 8 3s-3.6 3-8 3-8-1.3-8-3 3.6-3 8-3zM4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6",coach:"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8",list:"M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01",pipe:"M3 4h18l-7 8v6l-4 2v-8z",comm:"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z",say:"M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"};
-async function enter(u){UID=u.id;UK="hp_d_"+u.id;let d=null;
- try{const r=await SB.from("recruit_data").select("data").eq("user_id",UID).maybeSingle();d=r.data&&r.data.data}catch(e){}
- if(!d){try{d=JSON.parse(localStorage.getItem(UK)||"{}")}catch(e){d={}}}
+let TOK="",LOADED=false,DIRTY=false,ct,rt;
+function sv(st,m){let e=$("sv");if(!e){e=document.createElement("div");e.id="sv";e.className="sv";document.body.appendChild(e)}
+ if(!UID){e.style.display="none";return}e.style.display="block";e.dataset.s=st;
+ e.textContent=st=="saving"?"Saving\u2026":st=="ok"?"\u2713 Saved to your account \u00b7 "+new Date().toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}):st=="load"?"Couldn\u2019t load your saved profile. Retrying\u2026":"Not synced yet \u00b7 kept on this device, retrying"}
+async function enter(u,fresh){UID=u.id;UK="hp_d_"+u.id;let rd=null,ld0=null,err=false;LOADED=false;clearTimeout(rt);
+ try{const r=await SB.from("recruit_data").select("data").eq("user_id",UID).maybeSingle();if(r.error)err=true;else rd=r.data&&r.data.data}catch(e){err=true}
+ try{ld0=JSON.parse(localStorage.getItem(UK)||"null")}catch(e){}
+ let d=rd||ld0||{};if(rd&&ld0&&(ld0.ts||0)>(rd.ts||0))d=ld0;
  S={p:{},list:[],tab:"dash",...d};S.p={...S.p,email:u.email};
- {const h=location.hash.slice(1);if(TABS.some(x=>x[0]==h))S.tab=h;else history.replaceState(null,"","#"+S.tab)}
- const a=$("au");if(a)a.remove();render();cloud()}
-let ct;function cloud(){clearTimeout(ct);ct=setTimeout(async()=>{if(!SB||!UID)return;const r=await SB.from("recruit_data").upsert({user_id:UID,data:S,updated_at:new Date().toISOString()});if(r.error)console.warn(r.error.message)},800)}
-async function signOut(){cl();try{if(SB)await SB.auth.signOut()}catch(e){}UID="";UK="";showAuth("in")}
+ if(fresh){S.tab="profile";history.replaceState(null,"","#profile")}
+ else{const h=location.hash.slice(1);if(TABS.some(x=>x[0]==h))S.tab=h;else history.replaceState(null,"","#"+S.tab)}
+ const a=$("au");if(a)a.remove();render();
+ try{const g=await SB.auth.getSession();TOK=g.data.session?g.data.session.access_token:""}catch(e){}
+ if(err&&!rd){sv("load");rt=setTimeout(()=>{if(UID==u.id)enter(u,false)},6000);return}
+ LOADED=true;cloud()}
+function cloud(){if(!SB||!UID)return;DIRTY=true;clearTimeout(ct);if(LOADED)sv("saving");ct=setTimeout(push,500)}
+async function push(){if(!SB||!UID||!LOADED)return;try{const r=await SB.from("recruit_data").upsert({user_id:UID,data:S,updated_at:new Date().toISOString()});if(r.error)throw r.error;DIRTY=false;sv("ok")}catch(e){sv("err");clearTimeout(ct);ct=setTimeout(push,6000)}}
+function flush(){if(!DIRTY||!UID||!LOADED||!TOK)return;try{fetch(SUPABASE_URL+"/rest/v1/recruit_data?on_conflict=user_id",{method:"POST",keepalive:true,headers:{apikey:SUPABASE_ANON_KEY,Authorization:"Bearer "+TOK,"Content-Type":"application/json",Prefer:"resolution=merge-duplicates"},body:JSON.stringify({user_id:UID,data:S,updated_at:new Date().toISOString()})})}catch(e){}}
+addEventListener("pagehide",flush);document.addEventListener("visibilitychange",()=>{if(document.hidden)flush()});
+addEventListener("online",()=>{if(UID&&LOADED)cloud()});
+document.addEventListener("change",()=>{if(UID&&LOADED)save()});
+async function signOut(){cl();if(DIRTY&&LOADED)await push();try{if(SB)await SB.auth.signOut()}catch(e){}UID="";UK="";LOADED=false;TOK="";sv("ok");showAuth("in")}
 function showAuth0(m){let a=$("au");if(!a){a=document.createElement("div");a.id="au";a.className="au";document.body.appendChild(a)}
  const up=m=="up";a.innerHTML=`<div class="auL"><svg class="ct" viewBox="0 0 400 500" fill="none" stroke="#2d6bff" stroke-opacity=".28" stroke-width="2"><rect x="20" y="20" width="360" height="460"/><rect x="140" y="20" width="120" height="150"/><circle cx="200" cy="170" r="60"/><path d="M50 20v90a150 150 0 0 0 300 0V20"/><circle cx="200" cy="52" r="9"/><path d="M180 36h40"/></svg>
  <div class="logo" style="padding:0">${LOGO}<span class="wm">FullCourt<small>Recruit</small></span></div>
@@ -228,21 +242,21 @@ async function doAuth(m){if(BUSY)return;const e=$("ae").value.trim().toLowerCase
    if(r.error){bad(friendly(r.error));return}
    if(r.data.user&&Array.isArray(r.data.user.identities)&&r.data.user.identities.length===0){bad(friendly({code:"user_already_exists"}));return}
    if(!r.data.session){ok("Account created. We emailed a confirmation link to "+e+". Open it, then come back and sign in.");return}
-   await enter(r.data.user)}
+   await enter(r.data.user,true)}
   else{
    const r=await SB.auth.signInWithPassword({email:e,password:pw});
    if(r.error){bad(friendly(r.error));if(r.error.code=="email_not_confirmed"||/not confirmed/i.test(r.error.message||""))resendBtn(e);return}
-   await enter(r.data.user)}
+   await enter(r.data.user,true)}
  }catch(x){bad(friendly(x))}
  finally{BUSY=false;const b2=document.querySelector("#au .bx .btn");if(b2){b2.disabled=false;b2.textContent=m=="up"?"Create account":"Sign in"}}}
 async function doReset(){const e=$("ae").value.trim().toLowerCase();bad("");if(!SB)return bad("Sign-in isn\u2019t configured yet.");if(!/^\S+@\S+\.\S+$/.test(e))return bad("Enter a valid email address.");
  const r=await SB.auth.resetPasswordForEmail(e,{redirectTo:location.origin+location.pathname});if(r.error)bad(friendly(r.error));else ok("If that email has an account, a reset link is on its way.")}
 async function doNewPw(){const pw=$("ap").value;bad("");if(pw.length<8)return bad("Password must be at least 8 characters.");if(pw!=$("ap2").value)return bad("Passwords don\u2019t match.");
- const r=await SB.auth.updateUser({password:pw});if(r.error)return bad(r.error.message);REC=false;history.replaceState(null,"",location.pathname);enter(r.data.user)}
+ const r=await SB.auth.updateUser({password:pw});if(r.error)return bad(r.error.message);REC=false;history.replaceState(null,"",location.pathname);enter(r.data.user,true)}
 function boot(){document.documentElement.dataset.theme="dark";AFTER.say=AFTER_SAY;AFTER.comm=AFTER_COMM;
  if(!SB){showAuth("in");setTimeout(()=>bad("Sign-in isn\u2019t configured yet. Follow SETUP.md."),0);return}
  if(REC){showAuth("newpw");return}
- SB.auth.onAuthStateChange(ev=>{if(ev=="PASSWORD_RECOVERY"){REC=true;showAuth("newpw")}});
+ SB.auth.onAuthStateChange((ev,se)=>{if(se)TOK=se.access_token;if(ev=="PASSWORD_RECOVERY"){REC=true;showAuth("newpw")}});
  SB.auth.getSession().then(r=>{if(REC)return;if(r.data.session)enter(r.data.session.user);else showAuth("in")})}
 function go(t){if(location.hash.slice(1)==t){S.tab=t;save();render()}else location.hash=t}
 addEventListener("hashchange",()=>{const t=location.hash.slice(1);if(UK&&TABS.some(x=>x[0]==t)){S.tab=t;save();cl();render()}});
@@ -308,7 +322,7 @@ V.dash=()=>{const L=S.list,n=f=>L.filter(f).length;
  <div class="card"><b>Priority actions</b>${pri.length?"<ul>"+pri.map(p=>`<li>${p}</li>`).join("")+"</ul>":'<p class="sub">Nothing urgent. Nice work.</p>'}</div>
  <div class="card"><b>Recent activity</b>${all.length?all.sort((a,b)=>b.date>a.date?1:-1).slice(0,6).map(c=>`<div>${c.date} · ${esc(c.school)} · ${esc(c.type)} <span class="tag">${esc(c.outcome||"")}</span></div>`).join(""):'<p class="sub">No activity yet.</p>'}</div>`};
 const PF=[["first","First name"],["last","Last name"],["year","Graduation year"],["school","High school"],["prog","Academic program (e.g., IB)"],["birth","Birthplace"],["city","City, state"],["gpa","GPA"],["sat","SAT"],["act","ACT"],["major","Intended major"],["height","Height"],["weight","Weight"],["pos","Position"],["pos2","Secondary position"],["wing","Wingspan"],["hand","Dominant hand"],["team","High school team"],["aau","AAU/travel team"],["jersey","Jersey #"],["yrs","Varsity years"],["level","Level of interest (D1/D2/D3/undecided)"],["stats","Stats (PPG/RPG/APG)"],["strengths","Strengths"],["video","Highlight video URL"],["hudl","Hudl profile URL"],["yt","YouTube URL"],["phone","Phone"],["email","Email"],["parent","Parent/guardian contact (optional)"]];
-V.profile=()=>`<h1>My Profile</h1><p class="sub">Saved privately in this browser. Edit any time.</p><div class="card">${GRP.map(([t,ks])=>`<h3 class="sec">${t}</h3><div class="row">${ks.map(k=>{const f=PF.find(x=>x[0]==k);return f?`<div><label>${f[1]}</label><input value="${esc(S.p[k])}" onchange="S.p['${k}']=this.value;save()"></div>`:""}).join("")}</div>`).join("")}
+V.profile=()=>`<h1>My Profile</h1><p class="sub">Linked to your account (${esc(S.p.email||"")}). Every change saves automatically, and it will be here when you sign in on any device.</p><div class="card">${GRP.map(([t,ks])=>`<h3 class="sec">${t}</h3><div class="row">${ks.map(k=>{const f=PF.find(x=>x[0]==k);return f?`<div><label>${f[1]}</label><input value="${esc(S.p[k])}" oninput="S.p['${k}']=this.value;save()"></div>`:""}).join("")}</div>`).join("")}
 <p class="note">File uploads (photo, resume PDF, transcript) need a server, so this version stores links only. Paste a Drive or Dropbox link in the fields above.</p>
 <button class="btn" onclick="share()">Generate shareable profile</button> <span id="shr"></span></div><div class="card"><b>Backup</b><p class="sub" style="margin:4px 0 8px">Copy your data to move it to another device or version, or paste saved data to restore it.</p><textarea id="bk" rows="3"></textarea><br><br><button class="btn g" onclick="expd()">Show my data</button> <button class="btn g" onclick="impd()">Import pasted data</button></div>`;
 function share(){const p=S.p;const t=`${p.first||""} ${p.last||""} | Class of ${p.year||"?"} | ${p.pos||""} | ${p.height||""} | ${p.school||""}, ${p.city||""}\nGPA ${p.gpa||"?"} · SAT ${p.sat||"?"} · ACT ${p.act||"?"}\nStats: ${p.stats||""}\nHighlights: ${p.video||""} · Hudl: ${p.hudl||""}\nContact: ${p.email||""} ${p.phone||""}`;
