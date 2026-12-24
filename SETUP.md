@@ -26,3 +26,16 @@ Without a key the site uses the shared `DEMO_KEY`, which is rate limited (about 
 
 ## AI drafting (optional)
 "What Should I Say?" can write drafts with Claude instead of the built-in templates. In Vercel > Project > Settings > Environment Variables add `ANTHROPIC_API_KEY` (from console.anthropic.com, keep it secret), then redeploy. The `/api/draft` function only answers signed-in users. Without the key the app falls back to the templates.
+
+## Before you publish: email confirmation and password reset
+Supabase's built-in email sender allows only about 3 emails per hour, so confirmation and password-reset emails will fail once a few people register. Use your own email sender (SMTP) first.
+
+1. Create a free account at resend.com, add and verify a sending domain (or use their test sender for a small trial), and create an SMTP/API key.
+2. Supabase dashboard > Authentication > Emails > SMTP Settings > turn on Custom SMTP. Host `smtp.resend.com`, port `465`, username `resend`, password = your Resend API key, sender = an address on your verified domain.
+3. Authentication > URL Configuration: set Site URL to `https://fullcourt-recruit.vercel.app` and add the same address under Redirect URLs.
+4. Authentication > Providers > Email: turn ON "Confirm email".
+5. Test: sign up with a real inbox, click the link, sign in. Then use "Forgot password?" and set a new password.
+The app already handles the "check your email" message, resending the confirmation, and the reset-link flow.
+
+## Contact email
+Set `CONTACT` near the top of the "Legal" block in `index.html` (search for `const LEGAL_DATE`) so the Privacy Policy and Terms show your contact address.
