@@ -39,3 +39,13 @@ The app already handles the "check your email" message, resending the confirmati
 
 ## Contact email
 Set `CONTACT` near the top of the "Legal" block in `index.html` (search for `const LEGAL_DATE`) so the Privacy Policy and Terms show your contact address.
+
+## Paid subscription (Stripe)
+The $18.99-every-30-days plan runs on Supabase Edge Functions, so it works on any host.
+1. Run `supabase/subscriptions.sql` in the Supabase SQL editor.
+2. Deploy the three functions in `supabase/functions/` (`stripe-checkout`, `stripe-portal`, `stripe-webhook`). Each is one self-contained file. Turn **Verify JWT off for `stripe-webhook` only**.
+3. In Supabase, Edge Functions > Secrets, add `STRIPE_SECRET_KEY` (a Stripe secret or restricted key), `STRIPE_PRICE_ID` and `SITE_URL` (the site's address, no trailing slash).
+4. In Stripe, add a webhook endpoint pointing to `<supabase url>/functions/v1/stripe-webhook` for `checkout.session.completed`, `customer.subscription.*` and `invoice.paid` / `invoice.payment_failed`. No signing secret is needed: the function only reads the event id and re-fetches the event from Stripe.
+5. In `index.html`, set `PAY_ON=true`. Until then nobody is asked to pay.
+To give an account free access, insert a `subscriptions` row for that user with `status` = `comped`.
+Test mode uses Stripe's test keys; switch to live keys and a live price only when ready to take real payments.
