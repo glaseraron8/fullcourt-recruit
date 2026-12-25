@@ -15,3 +15,7 @@ create policy "own select" on public.subscriptions for select using (auth.uid() 
 grant usage on schema public to authenticated;
 grant select on public.subscriptions to authenticated;
 -- No insert, update or delete policies or grants for clients: only the server can change status.
+
+-- The Edge Functions run as service_role and need access to this table.
+grant usage on schema public to service_role;
+grant select, insert, update, delete on public.subscriptions to service_role;
