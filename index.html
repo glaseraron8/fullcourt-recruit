@@ -165,7 +165,7 @@ a{color:#ffb070}a:hover{color:#fff}
 const SUPABASE_URL="YOUR_SUPABASE_URL",SUPABASE_ANON_KEY="YOUR_SUPABASE_ANON_KEY";
 let REC=/type=recovery/.test(location.hash),SB=null,UID="";
 // Paid plan. PAY_ON stays false until Stripe is switched to live mode; while false nobody is asked to pay.
-const PAY_ON=false,PRICE_TXT="$18.99",PRICE_PER="every 30 days";
+const PAY_ON=true,PRICE_TXT="$18.99",PRICE_PER="every 30 days";
 let SUBS=null,SUBERR=false;
 try{if(!/^YOUR_/.test(SUPABASE_URL))SB=supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}})}catch(e){}
 
