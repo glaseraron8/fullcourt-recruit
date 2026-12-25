@@ -1,11 +1,31 @@
 {
-  "buildCommand": "mkdir -p dist && sed -e \"s|YOUR_SUPABASE_URL|$SUPABASE_URL|\" -e \"s|YOUR_SUPABASE_ANON_KEY|$SUPABASE_ANON_KEY|\" -e \"s|YOUR_SCORECARD_KEY|$SCORECARD_API_KEY|\" index.html > dist/index.html",
+  "buildCommand": "mkdir -p dist && sed -e \"s|YOUR_SUPABASE_URL|$SUPABASE_URL|\" -e \"s|YOUR_SUPABASE_ANON_KEY|$SUPABASE_ANON_KEY|\" -e \"s|YOUR_SCORECARD_KEY|$SCORECARD_API_KEY|\" index.html > dist/index.html && cp -r fonts vendor dist/",
   "outputDirectory": "dist",
   "headers": [
-    { "source": "/(.*)", "headers": [
-      { "key": "X-Content-Type-Options", "value": "nosniff" },
-      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-      { "key": "X-Frame-Options", "value": "DENY" }
-    ] }
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(self \"https://checkout.stripe.com\")"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains"
+        }
+      ]
+    }
   ]
 }
