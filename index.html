@@ -430,9 +430,10 @@ async function scLoad(n,pickId){const x=DB.find(d=>d[0]==n);const L=S.list.find(
   I.cand=list.map(c=>({id:c.id,nm:c["school.name"],city:c["school.city"],st:c["school.state"]})).slice(0,8);I.ld=1;I.scerr="pick";save();return false
  }catch(e){I.ld=1;I.scerr=/429/.test(e.message)?"rate":"net";save();return false}}
 async function ld(n){await scLoad(n)}
-async function ldi(i){await ld(DB[i][0]);det(i)}
+const detOn=i=>{const m=$("md");return !!m&&m.dataset.i==i};
+async function ldi(i){await ld(DB[i][0]);if(detOn(i))det(i)}
 async function ldl(i){await ld(S.list[i].name);render()}
-async function scChoose(i,id){await scLoad(DB[i][0],id);det(i)}
+async function scChoose(i,id){await scLoad(DB[i][0],id);if(detOn(i))det(i)}
 function snap(n,i){const I=(S.info||{})[n]||{};if(!I.ld||(I.sc&&I.scv!=2))return `<p><button class="btn g s" onclick="ldl(${i})">Load school info</button></p>`;
  const T=[["Acceptance rate",I.acc],["Avg SAT",I.sat],["ACT middle 50%",I.act],["Enrollment",I.enr],["Tuition",I.tui],["Grad rate",I.sc&&fP(I.sc.grad)],["Avg freshman GPA",I.gpa]].filter(t=>t[1]);
  if(!T.length)return `<p class="sub">No federal figures for this school yet. <button class="btn g s" onclick="ldl(${i})">Retry</button></p>`;
@@ -501,7 +502,7 @@ function det(i){cl();const {x,n,I,d,B,g,T,loc,open,sat,grad,est,au,U,A,SEC}=fm(i
  else if(I.scerr=="net")st=`<div class="note">Couldn’t reach the federal data service. Check your connection and tap Refresh.</div>`;
  else if(I.scerr=="notfound"||!d.id)st=`<div class="note">No College Scorecard match for this school, so the verified fields stay blank. Use the “find” links.</div>`;
  const ownL={1:"Public",2:"Private",3:"Private for-profit"}[d.own]||"";
- const dm=document.createElement("div");dm.id="md";
+ const dm=document.createElement("div");dm.id="md";dm.dataset.i=i;
  dm.innerHTML=`<div class="card"><div class="mdh"><h2>${esc(n)}</h2><button class="btn g s" onclick="cl()">Close</button></div><div class="mdb">
  <p><span class="tag">${esc(B.lv||x[1])}</span> <span class="tag">${esc(x[2])}</span> <span class="tag">${esc(((d.city||x[4])?(d.city||x[4])+", ":"")+(d.st||x[3]||"—"))}</span>${d.url?` <a href="https://${esc(String(d.url).replace(/^https?:\/\//,""))}" target="_blank" rel="noopener">school website ↗</a>`:""}${d.id?` · <a href="https://collegescorecard.ed.gov/school/?${d.id}" target="_blank" rel="noopener">College Scorecard ↗</a>`:""}</p>
  <div class="note"><b>${got} of ${tot}</b> fields filled. Only fields with sourced data are shown. Green “Sourced” fields come from federal data or the school’s official pages, as of the date shown. Fields with no sourced data are tucked into “add your own” at the bottom of each section, so nothing is guessed.</div>${st}
