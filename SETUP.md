@@ -25,7 +25,7 @@ School pages load SAT, acceptance rate, graduation rate and cost live from the U
 Without a key the site uses the shared `DEMO_KEY`, which is rate limited (about 30 requests per hour per visitor).
 
 ## AI drafting (optional)
-"What Should I Say?" can write drafts with Claude instead of the built-in templates. In Vercel > Project > Settings > Environment Variables add `ANTHROPIC_API_KEY` (from console.anthropic.com, keep it secret), then redeploy. The `/api/draft` function only answers signed-in users. Without the key the app falls back to the templates.
+"What Should I Say?" can write drafts with Claude instead of the built-in templates. The writer is `functions/api/draft.js` and runs on Cloudflare Pages for both site addresses. In Cloudflare > Workers & Pages > the Pages project > Settings > Variables and Secrets add a secret named `ANTHROPIC_API_KEY` (from platform.claude.com, keep it private) for Production, then redeploy. Without it, the site uses the templates. Optional: `DRAFT_MODEL`. `api/draft.js` is the older Vercel copy and is not used.
 
 ## Before you publish: email confirmation and password reset
 Supabase's built-in email sender allows only about 3 emails per hour, so confirmation and password-reset emails will fail once a few people register. Use your own email sender (SMTP) first.
