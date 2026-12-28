@@ -52,3 +52,9 @@ Test mode uses Stripe's test keys; switch to live keys and a live price only whe
 
 ## Live profile links
 Run `supabase/live-link.sql` in Supabase (SQL Editor > New query > paste > Run). It adds two tables and one function. If you ran an earlier version, run it again after it changes: it adds what is missing and keeps saved links and data. Run it before you publish a new `index.html` that needs it.
+
+## Search engines and analytics
+
+- `robots.txt` and `sitemap.xml` tell search engines to read the site. `indexnow-*.txt` proves ownership when notifying Bing and other IndexNow search engines.
+- Google Analytics uses the measurement ID set as `GA_ID` in `build.sh` (empty turns it off). It runs only for visitors who allow it, and never on live profile links.
+- Logo files are in `img/`.
