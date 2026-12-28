@@ -51,4 +51,4 @@ To give an account free access, insert a `subscriptions` row for that user with 
 Test mode uses Stripe's test keys; switch to live keys and a live price only when ready to take real payments.
 
 ## Live profile links
-Run `supabase/live-link.sql` once in Supabase (SQL Editor > New query > paste > Run). It adds two tables and one function and changes nothing that exists. Until then the Live link section says links aren't switched on, and everything else works.
+Run `supabase/live-link.sql` in Supabase (SQL Editor > New query > paste > Run). It adds two tables and one function. If you ran an earlier version, run it again after it changes: it adds what is missing and keeps saved links and data. Run it before you publish a new `index.html` that needs it.
