@@ -49,3 +49,6 @@ The $18.99-every-30-days plan runs on Supabase Edge Functions, so it works on an
 5. In `index.html`, set `PAY_ON=true`. Until then nobody is asked to pay.
 To give an account free access, insert a `subscriptions` row for that user with `status` = `comped`.
 Test mode uses Stripe's test keys; switch to live keys and a live price only when ready to take real payments.
+
+## Live profile links
+Run `supabase/live-link.sql` once in Supabase (SQL Editor > New query > paste > Run). It adds two tables and one function and changes nothing that exists. Until then the Live link section says links aren't switched on, and everything else works.
