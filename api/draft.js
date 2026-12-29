@@ -3,6 +3,8 @@
 // Only signed-in users can call it. The page sends facts, never instructions, so the endpoint can't be used for anything else.
 const ORIGINS = ["https://fullcourt-recruit.pages.dev", "https://fullcourt-recruit.vercel.app"];
 const PER_HOUR = 25;
+// Text about self-harm is never sent to the writer. The page shows how to reach a crisis line instead. Nothing is recorded.
+const HURT = /\b(?:kill|killing|hang|hanging) (?:myself|my self)\b|\bkms\b|\bshoot(?:ing)? myself\b(?! in the foot)|\bsuicidal\b|\b(?:commit|committing|attempt|attempted|attempting|thinking about|thinking of|considering) suicide\b|\b(?:want|wanna|going|gonna|ready|wish i could) (?:to )?(?:die|end it all|end my life|kill myself|hurt myself|cut myself)\b|\bend(?:ing)? my (?:own )?life\b|\bself[- ]?harm(?:ing)?\b|\bcutting myself\b(?! (?:off|out|down|from))|\bbetter off (?:dead|without me)\b|\bno reason to live\b|\b(?:don.?t|do not|dont) (?:want|wanna) (?:to )?(?:live|be alive|exist)(?: any ?more)?\b(?! (?:in|on|at|near|with|off|there|far))/i;
 const hits = new Map(); // best effort: resets when the server instance does
 
 const JOB = {
@@ -67,6 +69,7 @@ module.exports = async (req, res) => {
     if (!Object.hasOwn(JOB, situation) || !Object.hasOwn(SHAPE, format) || !facts || typeof facts !== "object") return res.status(400).json({ error: "Bad request" });
     const data = JSON.stringify(facts, null, 1);
     if (data.length > 14000) return res.status(400).json({ error: "Too long" });
+    if (HURT.test(data.replace(/’/g, "'"))) return res.status(200).json({ help: true });
 
     const now = Date.now(), mine = (hits.get(id) || []).filter((t) => now - t < 36e5);
     if (mine.length >= PER_HOUR) return res.status(429).json({ error: "Too many drafts this hour" });
