@@ -71,6 +71,14 @@ module.exports = async (req, res) => {
     const now = Date.now(), mine = (hits.get(id) || []).filter((t) => now - t < 36e5);
     if (mine.length >= PER_HOUR) return res.status(429).json({ error: "Too many drafts this hour" });
     hits.set(id, [...mine, now]);
+    // The real limit lives in the database (supabase/limits.sql), so a restart can't reset it. No answer means no draft.
+    const q = await fetch(process.env.SUPABASE_URL + "/rest/v1/rpc/take_ai", {
+      method: "POST",
+      headers: { Authorization: "Bearer " + tok, apikey: process.env.SUPABASE_ANON_KEY, "content-type": "application/json" },
+      body: "{}",
+    });
+    if (!q.ok) { console.error("draft: limits not set up", q.status); return res.status(503).json({ error: "Limits not set up" }); }
+    if ((await q.json()) !== true) return res.status(429).json({ error: "Daily limit reached" });
 
     const r = await fetch("https://api.anthropic.com/v1/messages", {
       method: "POST",
