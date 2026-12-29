@@ -1,6 +1,7 @@
 {
-  "buildCommand": "mkdir -p dist && sed -e \"s|YOUR_SUPABASE_URL|$SUPABASE_URL|\" -e \"s|YOUR_SUPABASE_ANON_KEY|$SUPABASE_ANON_KEY|\" -e \"s|YOUR_SCORECARD_KEY|$SCORECARD_API_KEY|\" index.html > dist/index.html && cp -r fonts vendor img dist/ && cp robots.txt sitemap.xml dist/",
+  "buildCommand": "mkdir -p dist && sed -e \"s|YOUR_SUPABASE_URL|$SUPABASE_URL|\" -e \"s|YOUR_SUPABASE_ANON_KEY|$SUPABASE_ANON_KEY|\" -e \"s|YOUR_SCORECARD_KEY|$SCORECARD_API_KEY|\" index.html > dist/index.html && cp -r fonts vendor img dist/ && cp pages/* dist/ && cp robots.txt sitemap.xml dist/",
   "outputDirectory": "dist",
+  "cleanUrls": true,
   "headers": [
     {
       "source": "/(.*)",

@@ -61,3 +61,13 @@ Run `supabase/live-link.sql` in Supabase (SQL Editor > New query > paste > Run).
 
 ## Daily limits
 Run `supabase/limits.sql` once in Supabase (SQL Editor > New query). It caps AI drafts at 20 a day per account and 150 a day for the whole site, limits how much one account can store, and caps live links at 300 per athlete. The AI writer refuses to run until this is in place. Keep auto-reload off in the Claude Console so prepaid credit is the most it can ever spend.
+
+## Limits, backups, error log and uptime
+
+- **Database:** run `supabase/hardening.sql` in the Supabase SQL Editor (after `limits.sql` and `live-link.sql`). It adds rate limits, an error log, daily copies of each athlete's saved work, account deletion and faster lookups. Safe to run again.
+- **Payments:** `supabase/functions/stripe-checkout`, `stripe-portal` and `stripe-webhook` replace the versions in Edge Functions. Keep "Verify JWT" off for `stripe-webhook` only. The secrets stay the same.
+- **Error log:** Supabase > Table Editor > `error_log`. No names, emails or accounts are stored. Kept 30 days.
+- **Uptime:** `.github/workflows/uptime.yml` checks the site, sign-in, database and payments every 15 minutes. GitHub emails you when a check fails. GitHub turns scheduled checks off after 60 days without a change to the repository, and emails you first.
+- **Backups:** the free Supabase plan has no full backups. Athletes can restore their own last 7 days from My Profile > Account. For a full copy of everything, use a paid plan or export the tables.
+- **Spending:** AI drafts stop at 20 per person and 150 for the whole site per day (`limits.sql`). Also set a monthly limit in the Anthropic console.
+- **Policy pages:** `pages/` holds /privacy, /terms, /cookies, /refunds, /help, /contact, the 404 page and icons.
