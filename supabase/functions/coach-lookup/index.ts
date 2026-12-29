@@ -10,10 +10,13 @@ Deno.serve(async (req) => {
   const { data: { user } } = await sb.auth.getUser();
   if (!user) return json({ error: "sign in required" }, 401);
   const { school, division, conference, state } = await req.json();
-  if (!school) return json({ error: "school required" }, 400);
+  if (typeof school !== "string" || !school || JSON.stringify([school, division, conference, state]).length > 400) return json({ error: "school required" }, 400);
   const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
   const { data: hit } = await admin.from("coach_cache").select("data,checked_at").eq("school", school).maybeSingle();
-  if (hit && Date.now() - new Date(hit.checked_at).getTime() < 14 * 864e5) return json(hit.data);
+  if (hit && Date.now() - new Date(hit.checked_at).getTime() < (hit.data?.coaches?.length ? 14 : 1) * 864e5) return json(hit.data);
+  // Same daily limits as the AI writer (supabase/limits.sql). No answer means no lookup.
+  const { data: ok } = await sb.rpc("take_ai");
+  if (ok !== true) return json({ error: "Daily limit reached" }, 429);
   const r = await fetch("https://api.anthropic.com/v1/messages", {
     method: "POST",
     headers: { "x-api-key": Deno.env.get("ANTHROPIC_API_KEY")!, "anthropic-version": "2023-06-01", "content-type": "application/json" },
@@ -37,6 +40,6 @@ Deno.serve(async (req) => {
     } catch { /* skip unverifiable */ }
   }
   const out = { coaches, checked };
-  if (coaches.length) await admin.from("coach_cache").upsert({ school, data: out, checked_at: new Date().toISOString() });
+  await admin.from("coach_cache").upsert({ school, data: out, checked_at: new Date().toISOString() });
   return json(out);
 });
