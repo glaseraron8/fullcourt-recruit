@@ -432,6 +432,8 @@ html[data-bg]{background:var(--bk1)}html[data-bg] body:before{background:url("da
 #gab{position:fixed;z-index:40;right:20px;bottom:20px;width:min(400px,calc(100vw - 32px));padding:18px 20px;background:#fff;border:1px solid var(--line-d);border-radius:14px;box-shadow:0 24px 60px -18px var(--k60,rgb(20 6 10/.6))}#gab p{margin:0 0 14px;font-size:14.5px}#gab .acts{display:flex;gap:10px}@media(max-width:760px){#gab{right:16px;bottom:calc(84px + env(safe-area-inset-bottom,0px))}}@media print{#gab{display:none}}
 @media(max-width:480px){.ht .lgm{width:34px;height:34px}.ht .logo{gap:8px}}
 @media(max-width:480px){.ht .logo .wm,.ht .logo .wm small{font-size:15px}}@media(max-width:360px){.ht .logo .wm{display:none}.ht .lgm{width:42px;height:42px}}
+[role=dialog]:focus{outline:0}
+#mdr.open{transition:visibility 0s}#mdr .ms button:focus-visible,#mdr .ms a:focus-visible{outline-offset:4px}
 
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.btn:hover,.cta:hover,.btn:active,.cta:active{transform:none!important}}
 </style></head><body>
@@ -440,7 +442,7 @@ html[data-bg]{background:var(--bk1)}html[data-bg] body:before{background:url("da
 <script src="vendor/supabase.js"></script><script src="vendor/motion.js" defer></script><script src="vendor/map.js" defer onload="mapReady()" onerror="mapFail()"></script><script src="vendor/schools.js" defer onload="scReady()" onerror="SCF=1;scReady()"></script>
 <script>
 const GA_ID=(k=>/^G-/.test(k)?k:"")("YOUR_GA_ID");
-const SUPABASE_URL="YOUR_SUPABASE_URL",SUPABASE_ANON_KEY="YOUR_SUPABASE_ANON_KEY";
+const SUPABASE_URL="https://olkhsydzyxcmdmdvmpal.supabase.co",SUPABASE_ANON_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9sa2hzeWR6eXhjbWRtZHZtcGFsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc4MTI5ODksImV4cCI6MjExMzM4ODk4OX0.8YvF_CEe7KvkR3uo-bWn_puijn_OUQutsXbOCbWSAVc";
 let REC=/type=recovery/.test(location.hash),SB=null,UID="";
 // Paid plan. PAY_ON stays false until Stripe is switched to live mode; while false nobody is asked to pay.
 const PAY_ON=true,PRICE_TXT="$18.99",PRICE_PER="every 30 days";
@@ -487,10 +489,11 @@ async function enter(u,fresh){UID=u.id;UK="hp_d_"+u.id;let rd=null,ld0=null,err=
  else{const h=location.hash.slice(1);if(TABS.some(x=>x[0]==h))S.tab=h;else history.replaceState(null,"","#"+S.tab)}
  if(PAY_ON)await loadSub();for(const k of ["au","home"]){const a=$(k);if(a)a.remove()}render();skelOff();navBoot();
  try{const g=await SB.auth.getSession();TOK=g.data.session?g.data.session.access_token:""}catch(e){}
- if(err&&!rd){sv("load",window.LERR);rt=setTimeout(()=>{if(UID==u.id)enter(u,false)},6000);return}
- LOADED=true;cloud()}
+ if(err&&!rd){sv("load",window.LERR);rt=setTimeout(()=>{if(UID==u.id)enter(u,false)},later());return}
+ RTY=0;LOADED=true;cloud()}
 function cloud(){if(!SB||!UID)return;DIRTY=true;clearTimeout(ct);if(LOADED)sv("saving");ct=setTimeout(push,500)}
-async function push(){if(!SB||!UID||!LOADED)return;try{const r=await SB.from("recruit_data").upsert({user_id:UID,data:S,updated_at:new Date().toISOString()});if(r.error)throw r.error;DIRTY=false;sv("ok");lkPush()}catch(e){console.warn("save failed",e);sv("err",(e&&(e.message||e.code))||String(e));clearTimeout(ct);ct=setTimeout(push,6000)}}
+let RTY=0;const later=()=>Math.min(6e3*2**RTY++,3e5);
+async function push(){if(!SB||!UID||!LOADED)return;try{const r=await SB.from("recruit_data").upsert({user_id:UID,data:S,updated_at:new Date().toISOString()});if(r.error)throw r.error;RTY=0;DIRTY=false;sv("ok");lkPush()}catch(e){console.warn("save failed",e);sv("err",(e&&(e.message||e.code))||String(e));clearTimeout(ct);ct=setTimeout(push,later())}}
 function flush(){if(!DIRTY||!UID||!LOADED||!TOK)return;try{fetch(SUPABASE_URL+"/rest/v1/recruit_data?on_conflict=user_id",{method:"POST",keepalive:true,headers:{apikey:SUPABASE_ANON_KEY,Authorization:"Bearer "+TOK,"Content-Type":"application/json",Prefer:"resolution=merge-duplicates"},body:JSON.stringify({user_id:UID,data:S,updated_at:new Date().toISOString()})})}catch(e){}}
 addEventListener("pagehide",flush);document.addEventListener("visibilitychange",()=>{if(document.hidden)flush()});
 addEventListener("online",()=>{if(UID&&LOADED)cloud()});
@@ -503,13 +506,13 @@ function showAuth0(m){skelOff();let a=$("au");if(!a){a=document.createElement("d
  <small class="sub">Built for high school men’s basketball recruits.</small></div>
  <div class="auR"><div class="bx" onkeydown="if(event.key=='Enter')doAuth('${m}')"><h1>${up?"Create account":"Sign in"}</h1><p class="sub">${up?"Start organizing your recruiting.":"Welcome back. Pick up where you left off."}</p>
  <label for="ae">Email</label><input id="ae" type="email" autocomplete="email"><label for="ap">Password</label><input id="ap" type="password" autocomplete="${up?"new-password":"current-password"}"><label class="ckl"><input type="checkbox" role="switch" class="sw" onchange="for(const i of document.querySelectorAll('#ap,#ap2'))i.type=this.checked?'text':'password'">Show password</label>${up?'<label for="ap2">Confirm password</label><input id="ap2" type="password" autocomplete="new-password"><label class="ckl"><input id="age" type="checkbox"><span>I am 13 or older and agree to the <a href="#" onclick="legal(\'terms\');return false">Terms of Use</a> and <a href="#" onclick="legal(\'privacy\');return false">Privacy Policy</a>.</span></label>':""}
- <div class="er" id="aer"></div><button class="btn" style="width:100%" onclick="doAuth('${m}')">${up?"Create account":"Sign in"}</button>
+ <div class="er" id="aer" role="alert"></div><button class="btn" style="width:100%" onclick="doAuth('${m}')">${up?"Create account":"Sign in"}</button>
  <p class="sub" style="margin-top:16px">${up?"Already have an account?":"New here?"} <button class="lnk" onclick="showAuth('${up?"in":"up"}')">${up?"Sign in":"Create an account"}</button></p>
  <small class="sub">Your account is protected by secure email sign-in. <a href="#" onclick="legal('terms');return false">Terms</a> and <a href="#" onclick="legal('privacy');return false">Privacy</a></small></div></div>`}
 function showAuth(m){bgSet("");gaPage(m=="up"?"up":"signin");const hm=$("home");if(hm)hm.remove();showAuth0(m=="up"?"up":"in");const b=document.querySelector("#au .bx");
  if(m=="in"){$("aer").insertAdjacentHTML("beforebegin",'<p class="sub" style="margin:8px 0 0"><button class="lnk" onclick="showAuth(\'reset\')">Forgot password?</button></p>')}
- if(m=="reset"){b.innerHTML='<h1>Reset password</h1><p class="sub">Enter your email and we\u2019ll send a reset link.</p><label for="ae">Email</label><input id="ae" type="email" autocomplete="email"><div class="er" id="aer"></div><button class="btn" style="width:100%" onclick="doReset()">Send reset link</button><p class="sub" style="margin-top:16px"><button class="lnk" onclick="showAuth(\'in\')">Back to sign in</button></p>';b.onkeydown=e=>{if(e.key=="Enter")doReset()}}
- if(m=="newpw"){b.innerHTML='<h1>Choose a new password</h1><label>New password</label><input id="ap" type="password" autocomplete="new-password"><label>Confirm password</label><input id="ap2" type="password" autocomplete="new-password"><div class="er" id="aer"></div><button class="btn" style="width:100%" onclick="doNewPw()">Save password</button>';b.onkeydown=e=>{if(e.key=="Enter")doNewPw()}}}
+ if(m=="reset"){b.innerHTML='<h1>Reset password</h1><p class="sub">Enter your email and we\u2019ll send a reset link.</p><label for="ae">Email</label><input id="ae" type="email" autocomplete="email"><div class="er" id="aer" role="alert"></div><button class="btn" style="width:100%" onclick="doReset()">Send reset link</button><p class="sub" style="margin-top:16px"><button class="lnk" onclick="showAuth(\'in\')">Back to sign in</button></p>';b.onkeydown=e=>{if(e.key=="Enter")doReset()}}
+ if(m=="newpw"){b.innerHTML='<h1>Choose a new password</h1><label>New password</label><input id="ap" type="password" autocomplete="new-password"><label>Confirm password</label><input id="ap2" type="password" autocomplete="new-password"><div class="er" id="aer" role="alert"></div><button class="btn" style="width:100%" onclick="doNewPw()">Save password</button>';b.onkeydown=e=>{if(e.key=="Enter")doNewPw()}}}
 const ok=(t)=>{const e=$("aer");e.style.color="#1d6b45";e.textContent=t},bad=(t)=>{const e=$("aer");e.style.color="";e.textContent=t};
 let BUSY=false;
 function friendly(er){const m=String(er&&er.message||"").toLowerCase(),c=(er&&(er.code||er.error_code))||"",st=er&&er.status;
@@ -596,6 +599,31 @@ function gaBoot(){if(!GA_ID||gaOff())return;window["ga-disable-"+GA_ID]=false;if
 function gaPage(t){gaAsk();if(!window.gtag||gaOff())return;const app=TABS.find(x=>x[0]==t),n=app?app[1]:t=="home"?"Homepage":t=="up"?"Create account":"Sign in",u=location.origin+"/"+(t=="home"?"":(app?"app/":"")+t);gtag("set",{page_location:u,page_title:n});gtag("event","page_view",{page_location:u,page_title:n})}
 const gaEv=n=>{if(window.gtag&&!gaOff())gtag("event",n,{method:"email"})};
 const gaForm=()=>GA_ID?`<label class="ckl gao"><input type="checkbox" role="switch" class="sw"${gaOff()?"":" checked"} onchange="gaSay(this.checked?'1':'0')"><span>Count my visits in Google Analytics on this device. It never gets your name, email or anything you type.</span></label>`:"";
+
+/* Windows and keyboards: when a school, the menu or a policy opens, the keyboard goes into it, stays in it, and returns to where it was. */
+(()=>{
+ const OV="#md,#lg,#mdr",FC='a[href],button,input:not([type=hidden]),select,textarea,summary,[tabindex="0"]';
+ const live=()=>{const l=$("lg"),m=$("mdr"),d=$("md");return l&&l.style.display!="none"&&l.querySelector(".pn")||m&&m.classList.contains("open")&&m.querySelector(".pn")||d&&!d.hidden&&d.firstElementChild||null};
+ const sig=e=>[e.tagName,e.id,e.getAttribute("onclick"),(e.textContent||"").trim().slice(0,60)].join("|");
+ let cur=null,kind="",last=null,inn="";const op={},sg={};
+ const note=e=>{if(!e||!e.closest||e.closest("#dd,#pm"))return;last=e;if(cur&&cur.contains(e))inn=sig(e)};
+ const twin=(s,box)=>s&&box?[...box.querySelectorAll(FC)].find(e=>sig(e)==s&&e.checkVisibility()):null;
+ const lost=()=>{const a=document.activeElement;return !a||a==document.body||!!a.closest("[inert],[hidden]")||!a.checkVisibility()};
+ const put=e=>{if(!e)return;e.focus({preventScroll:true});if(document.activeElement!=e)setTimeout(()=>{if(e==cur||!cur)e.focus({preventScroll:true})},60)}; // the menu is still invisible for its first frame
+ document.addEventListener("focusin",e=>note(e.target),true);
+ document.addEventListener("click",e=>note(e.target.closest&&e.target.closest("button,a[href],summary,[role=button]")),true); // Safari doesn't focus a clicked button
+ function sync(){const d=live(),k=d?d.closest(OV).id:"";if(d==cur)return;const was=kind,old=cur;cur=d;kind=k;
+  if(d){d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.tabIndex=-1;const h=d.querySelector("h2");if(k=="md"&&h)d.setAttribute("aria-label",h.textContent);
+   if(k==was){if(lost())put(twin(inn,d)||d)}
+   else if(was&&op[was]&&d.contains(op[was]))put(op[was]);
+   else{op[k]=last;sg[k]=last?sig(last):"";put(d)}}
+  else if(was&&(lost()||(old&&old.contains(document.activeElement)))){const b=op[was];put(b&&b.isConnected&&b.checkVisibility()?b:twin(sg[was],$("v"))||$("v"))}}
+ new MutationObserver(sync).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:["class","style","hidden","id"]});
+ document.addEventListener("keydown",e=>{if(e.key!="Tab"||!cur||DD||$("pm"))return;const a=[...cur.querySelectorAll(FC)].filter(x=>x.tabIndex>=0&&!x.disabled&&x.checkVisibility({visibilityProperty:true}));if(!a.length){e.preventDefault();return}
+  const n=document.activeElement,i=cur.contains(n);if(!i||(e.shiftKey?n==a[0]||n==cur:n==a[a.length-1])){e.preventDefault();a[e.shiftKey?a.length-1:0].focus()}},true);
+})();
+/* Failed saves and loads wait longer each time, up to 5 minutes, instead of asking the server every 6 seconds forever. */
+addEventListener("online",()=>{if(UID&&LOADED&&DIRTY){RTY=0;clearTimeout(ct);push()}});
 function boot(){{const k=location.hash.match(/^#p\/(?:[a-z0-9-]{1,60}\/)?([a-z0-9]{20,40})$/);if(k&&SB){document.documentElement.dataset.theme="light";showPub(k[1]);return}}gaBoot();try{bgSet(localStorage.getItem("fc_bg")||"")}catch(e){}skel();document.documentElement.dataset.theme="light";AFTER.say=AFTER_SAY;AFTER.comm=AFTER_COMM;
  if(!SB){showAuth("in");setTimeout(()=>bad("Sign-in isn\u2019t configured yet. Follow SETUP.md."),0);return}
  if(REC){showAuth("newpw");return}
@@ -998,7 +1026,7 @@ const lkPage=(d,sc,n={})=>(sc?`<section class="lkfs"><p class="lkfr">For the coa
 /* Someone else's page: treat every value as text, and keep only the shapes we expect. */
 function lkClean(d){const p={},s=v=>typeof v=="string"?v.slice(0,800):"",n=v=>Number.isInteger(v)&&v>=0&&v<1000?v:null;for(const k of [...LKF,...Object.values(LKX).flat()])p[k]=s(d&&d.p&&d.p[k]);
  return{p,g:(Array.isArray(d&&d.g)?d.g:[]).slice(0,10).filter(g=>g&&/^\d{4}-\d\d-\d\d$/.test(g.date)).map(g=>({date:g.date,opp:s(g.opp).slice(0,80),at:s(g.at),...Object.fromEntries(["us","them","pts","reb","ast","stl","blk"].map(k=>[k,n(g[k])]))}))}}
-async function showPub(slug){const h=document.createElement("div"),m=document.createElement("meta");m.name="robots";m.content="noindex";document.head.append(m);h.id="pub";h.setAttribute("role","main");const top=`<header class="pbh"><a class="logo" href="/">${LOGO}<span class="wm">FullCourt<small>Recruit</small></span></a></header>`;h.innerHTML=top+'<p class="pbm" role="status">Loading this player’s page…</p>';document.body.append(h);
+async function showPub(slug){const h=document.createElement("div"),m=document.createElement("meta");m.name="robots";m.content="noindex";document.head.append(m);h.id="pub";h.setAttribute("role","main");const top=`<header class="pbh"><a class="logo" href="/" aria-label="FullCourt Recruit homepage">${LOGO}<span class="wm">FullCourt<small>Recruit</small></span></a></header>`;h.innerHTML=top+'<p class="pbm" role="status">Loading this player’s page…</p>';document.body.append(h);
  let r=null,bad=false;try{const x=await SB.rpc("open_profile",{k:slug});if(x.error)throw x.error;r=x.data}catch(e){bad=true}
  if(!r){h.innerHTML=top+`<div class="pbm"><h1>${bad?"This page didn’t load":"This link isn’t active"}</h1><p>${bad?"Check your connection and try again.":"The player may have turned it off, or part of the address is missing. Reply to them and ask for a new one."}</p>${bad?'<button class="btn" onclick="location.reload()">Try again</button>':""}</div>`;return}
  const key=r=>JSON.stringify([r.updated_at,r.school,r.note]);let seen="";
@@ -1063,7 +1091,7 @@ const pfCard=()=>{const e=$("pfc");if(e)e.innerHTML=pcard();if($("sha"))share(tr
 AFTER.db=()=>{dbf.n=50;dbf()};AFTER.coach=()=>{};
 const AI_ON=true;let SRV=null;async function srvAI(body){const r=await fetch(AIURL,{method:"POST",headers:{"Content-Type":"application/json",Authorization:"Bearer "+TOK},body:JSON.stringify(body)});if(!r.ok){const e=new Error("srv");e.code=r.status;throw e}const j=await r.json();if(!j.text)throw new Error("empty");SRV=true;return j}
 let SMP=null;(async()=>{try{SMP=await claude.use("sample")}catch(e){}})();
-const SC_KEY=(k=>(!k||k.indexOf("YOUR_")==0)?"DEMO_KEY":k)("YOUR_SCORECARD_KEY");
+const SC_KEY=(k=>(!k||k.indexOf("YOUR_")==0)?"DEMO_KEY":k)("DEMO_KEY");
 const SC_ALL=["id","school.name","school.city","school.state","school.school_url","school.ownership","school.degrees_awarded.predominant","latest.student.size","latest.admissions.admission_rate.overall","latest.admissions.sat_scores.average.overall","latest.admissions.sat_scores.25th_percentile.critical_reading","latest.admissions.sat_scores.75th_percentile.critical_reading","latest.admissions.sat_scores.25th_percentile.math","latest.admissions.sat_scores.75th_percentile.math","latest.admissions.act_scores.25th_percentile.cumulative","latest.admissions.act_scores.75th_percentile.cumulative","latest.cost.tuition.in_state","latest.cost.tuition.out_of_state","latest.cost.avg_net_price.overall","latest.cost.roomboard.oncampus","latest.completion.completion_rate_4yr_150nt","latest.completion.completion_rate_less_than_4yr_150nt","latest.student.retention_rate.four_year.full_time","latest.student.retention_rate.lt_four_year.full_time","latest.earnings.10_yrs_after_entry.median","latest.aid.pell_grant_rate","latest.aid.median_debt.graduates.overall","latest.cost.attendance.academic_year","latest.cost.attendance.program_year","school.locale","latest.academics.program_percentage"];
 const SC_MIN=["id","school.name","school.city","school.state","school.school_url","school.ownership","school.degrees_awarded.predominant","latest.student.size","latest.admissions.admission_rate.overall","latest.admissions.sat_scores.average.overall","latest.cost.tuition.in_state","latest.cost.tuition.out_of_state"];
 const SC_AL={"North Carolina":"University of North Carolina at Chapel Hill","North Carolina A&T":"North Carolina A T State University","North Carolina Central":"North Carolina Central University","South Carolina":"University of South Carolina Columbia","East Carolina":"East Carolina University","Western Carolina":"Western Carolina University","Coastal Carolina":"Coastal Carolina University","South Carolina State":"South Carolina State University","UNC Asheville":"University of North Carolina at Asheville","UNC Greensboro":"University of North Carolina at Greensboro","UNC Pembroke":"University of North Carolina at Pembroke","Charlotte":"University of North Carolina at Charlotte","Georgia":"University of Georgia","Virginia":"University of Virginia","Maryland":"University of Maryland College Park","Washington":"University of Washington Seattle Campus","Florida":"University of Florida","Kansas":"University of Kansas","Kentucky":"University of Kentucky","UCF":"University of Central Florida","SMU":"Southern Methodist University","BYU":"Brigham Young University","TCU":"Texas Christian University","LSU":"Louisiana State University","UNLV":"University of Nevada Las Vegas","UConn":"University of Connecticut","Ole Miss":"University of Mississippi","USC":"University of Southern California","UCLA":"University of California Los Angeles","FIU":"Florida International University","VCU":"Virginia Commonwealth University","UAB":"University of Alabama at Birmingham","UTEP":"University of Texas at El Paso","UTSA":"University of Texas at San Antonio","UMass":"University of Massachusetts Amherst","NC State":"North Carolina State University","Miami (FL)":"University of Miami","Miami (OH)":"Miami University Oxford","Pitt":"University of Pittsburgh","Pittsburgh":"University of Pittsburgh","Cal":"University of California Berkeley","California":"University of California Berkeley","Penn":"University of Pennsylvania","Penn State":"Pennsylvania State University","UNC Wilmington":"University of North Carolina Wilmington","Saint Joseph's":"Saint Josephs University","St. John's":"St Johns University","Texas A&M":"Texas A M University","UMBC":"University of Maryland Baltimore County","FAU":"Florida Atlantic University","UCSB":"University of California Santa Barbara","UC Davis":"University of California Davis","UC Irvine":"University of California Irvine","UC San Diego":"University of California San Diego","Loyola Chicago":"Loyola University Chicago","Ohio State":"Ohio State University","Michigan State":"Michigan State University"};

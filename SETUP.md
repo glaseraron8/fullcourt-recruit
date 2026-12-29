@@ -58,3 +58,6 @@ Run `supabase/live-link.sql` in Supabase (SQL Editor > New query > paste > Run).
 - `robots.txt` and `sitemap.xml` tell search engines to read the site. `indexnow-*.txt` proves ownership when notifying Bing and other IndexNow search engines.
 - Google Analytics uses the measurement ID set as `GA_ID` in `build.sh` (empty turns it off). It runs only for visitors who allow it, and never on live profile links.
 - Logo files are in `img/`.
+
+## Daily limits
+Run `supabase/limits.sql` once in Supabase (SQL Editor > New query). It caps AI drafts at 20 a day per account and 150 a day for the whole site, limits how much one account can store, and caps live links at 300 per athlete. The AI writer refuses to run until this is in place. Keep auto-reload off in the Claude Console so prepaid credit is the most it can ever spend.
