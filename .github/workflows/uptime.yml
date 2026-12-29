@@ -1,0 +1,36 @@
+# Checks the live site every 15 minutes. If something is down, the run fails and GitHub emails the repository owner.
+name: Uptime check
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: uptime
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Website, database and payments
+        run: |
+          set -u
+          SITE=https://fullcourt-recruit.pages.dev
+          BAD=0
+          get() { curl -sS --max-time 20 --retry 3 --retry-delay 15 --retry-all-errors "$@"; }
+          HOME_PAGE=$(get -f "$SITE/") || HOME_PAGE=""
+          case "$HOME_PAGE" in *"FullCourt Recruit"*) echo "ok   website";; *) echo "::error::The website is not loading"; BAD=1;; esac
+          [ "$(get -o /dev/null -w '%{http_code}' "$SITE/privacy")" = 200 ] && echo "ok   policy pages" || { echo "::error::The policy pages are not loading"; BAD=1; }
+          # The database address and public key are the same ones every visitor's browser gets.
+          DB=$(printf '%s' "$HOME_PAGE" | grep -oE 'https://[a-z0-9]{20}\.supabase\.co' | head -1)
+          KEY=$(printf '%s' "$HOME_PAGE" | grep -oE 'eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+' | head -1)
+          [ "$(get -o /dev/null -w '%{http_code}' -H "apikey: $KEY" "$DB/auth/v1/health")" = 200 ] && echo "ok   sign-in" || { echo "::error::Sign-in is down"; BAD=1; }
+          # Also clears expired counts and error reports.
+          CODE=$(get -o /dev/null -w '%{http_code}' -H "apikey: $KEY" -H "Authorization: Bearer $KEY" -H "content-type: application/json" -d '{}' "$DB/rest/v1/rpc/tidy")
+          [ "$CODE" = 200 ] && echo "ok   database" || { echo "::error::The database answered $CODE"; BAD=1; }
+          for F in stripe-checkout stripe-portal; do
+            CODE=$(get -o /dev/null -w '%{http_code}' -X OPTIONS "$DB/functions/v1/$F")
+            [ "$CODE" = 200 ] && echo "ok   $F" || { echo "::error::$F answered $CODE"; BAD=1; }
+          done
+          exit $BAD
